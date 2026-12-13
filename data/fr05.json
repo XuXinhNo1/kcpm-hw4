@@ -74,6 +74,17 @@
       "expectedProducts": [
         "Bàn phím cơ Keychron Q1"
       ]
+    },
+    {
+      "id": "TC-FR05-05",
+      "category": "boundary-min-length",
+      "title": "Tìm kiếm tại biên dưới độ dài từ khóa L = 1 (i)",
+      "query": "i",
+      "expectedCount": 2,
+      "expectedProducts": [
+        "iPhone 15 Pro Max",
+        "Tai nghe AirPods Pro 2"
+      ]
     }
   ],
   "clearSearchCase": {
@@ -129,5 +140,26 @@
     "title": "Trang chủ chỉ có đúng 1 thẻ h1 duy nhất với tiêu đề mô tả nội dung trang",
     "expectedH1Count": 1,
     "expectedHeadingText": "Danh sách sản phẩm"
+  },
+  "securityCases": {
+    "sqliBypass": {
+      "id": "TC-FR05-08",
+      "title": "Chống SQL Injection dạng vượt điều kiện OR trên ô tìm kiếm",
+      "query": "' OR '1'='1",
+      "expectedCount": 0
+    },
+    "sqliSyntaxCrash": {
+      "id": "TC-FR05-09",
+      "title": "Xử lý an toàn ký tự nháy đơn, không trả HTTP 500 hoặc lộ lỗi SQLite",
+      "query": "'",
+      "expectedStatus": 200,
+      "forbiddenErrorPattern": "Database Error|SQLITE_ERROR"
+    },
+    "xssEscape": {
+      "id": "TC-FR05-10",
+      "title": "Escape an toàn thẻ HTML/XSS trong từ khóa tìm kiếm, không render DOM độc hại",
+      "query": "<h3 id='xss-probe' style='color:red'>XSS</h3>",
+      "forbiddenProbeSelector": "#xss-probe"
+    }
   }
 }

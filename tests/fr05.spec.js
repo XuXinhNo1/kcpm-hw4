@@ -229,4 +229,78 @@ test.describe('FR-05: Xem danh sách & Tìm kiếm sản phẩm (Web Frontend)',
       'SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM'
     ).toHaveCount(tc.expectedH1Count);
   });
+
+  test(`${fr05Data.securityCases.sqliBypass.id}: ${fr05Data.securityCases.sqliBypass.title}`, async ({
+    page,
+  }) => {
+    const tc = fr05Data.securityCases.sqliBypass;
+    const searchInput = page.getByPlaceholder('Tìm kiếm...');
+    const searchButton = page.getByRole('button', { name: 'Tìm', exact: true });
+    const productCards = page.locator('main .grid > div');
+
+    await searchInput.fill(tc.query);
+    const [searchResponse] = await Promise.all([
+      page.waitForResponse(
+        (res) =>
+          res.url().includes('/api/products?search=') &&
+          res.request().method() === 'GET'
+      ),
+      searchButton.click(),
+    ]);
+
+    expect(searchResponse.status()).toBe(200);
+    await expect(
+      productCards,
+      'SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi'
+    ).toHaveCount(tc.expectedCount);
+  });
+
+  test(`${fr05Data.securityCases.sqliSyntaxCrash.id}: ${fr05Data.securityCases.sqliSyntaxCrash.title}`, async ({
+    page,
+  }) => {
+    const tc = fr05Data.securityCases.sqliSyntaxCrash;
+    const searchInput = page.getByPlaceholder('Tìm kiếm...');
+    const searchButton = page.getByRole('button', { name: 'Tìm', exact: true });
+
+    await searchInput.fill(tc.query);
+    const [searchResponse] = await Promise.all([
+      page.waitForResponse(
+        (res) =>
+          res.url().includes('/api/products?search=') &&
+          res.request().method() === 'GET'
+      ),
+      searchButton.click(),
+    ]);
+
+    expect(
+      searchResponse.status(),
+      'SEC-05 yêu cầu xử lý an toàn ký tự nháy đơn, không trả HTTP 500'
+    ).toBe(tc.expectedStatus);
+    await expect(page.locator('main')).not.toContainText(
+      new RegExp(tc.forbiddenErrorPattern, 'i')
+    );
+  });
+
+  test(`${fr05Data.securityCases.xssEscape.id}: ${fr05Data.securityCases.xssEscape.title}`, async ({
+    page,
+  }) => {
+    const tc = fr05Data.securityCases.xssEscape;
+    const searchInput = page.getByPlaceholder('Tìm kiếm...');
+    const searchButton = page.getByRole('button', { name: 'Tìm', exact: true });
+
+    await searchInput.fill(tc.query);
+    await Promise.all([
+      page.waitForResponse(
+        (res) =>
+          res.url().includes('/api/products?search=') &&
+          res.request().method() === 'GET'
+      ),
+      searchButton.click(),
+    ]);
+
+    await expect(
+      page.locator(tc.forbiddenProbeSelector),
+      'SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại'
+    ).toHaveCount(0);
+  });
 });
