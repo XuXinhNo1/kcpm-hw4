@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Runtime artifacts (isolated SQLite DBs, temporary preloaders, logs)
+.runtime/
+
+# Playwright default raw output
+test-results/
+playwright-report/
+blob-report/
+
+# Submission archives
+*.zip
+*.ZIP
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+npm-debug.log*

@@ -1,0 +1,15 @@
+{
+  "name": "hw04-eshop-automation",
+  "version": "1.0.0",
+  "description": "HW04 Automation Testing suite for EShop SUT (FR-05, FR-11 Web, FR-16) using Playwright JavaScript",
+  "private": true,
+  "scripts": {
+    "install:browsers": "node scripts/install-browsers.cjs",
+    "test": "node scripts/run-matrix.cjs",
+    "test:matrix": "node scripts/run-matrix.cjs",
+    "test:pw": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}
