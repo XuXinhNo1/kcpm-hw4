@@ -84,7 +84,7 @@ test.describe('FR-05: Xem danh sách & Tìm kiếm sản phẩm (Web Frontend)',
       ),
       searchButton.click(),
     ]);
-    expect(filteredResponse.status()).toBe(200);
+    expect([200, 304]).toContain(filteredResponse.status());
     await expect(productTitles).toHaveText(tc.initialExpectedProducts);
 
     await searchInput.fill(tc.clearedQuery);
@@ -98,7 +98,7 @@ test.describe('FR-05: Xem danh sách & Tìm kiếm sản phẩm (Web Frontend)',
       searchButton.click(),
     ]);
 
-    expect(resetResponse.status()).toBe(200);
+    expect([200, 304]).toContain(resetResponse.status());
     await expect(productCards).toHaveCount(tc.expectedCount);
     await expect(productTitles).toHaveText(tc.expectedProducts);
   });

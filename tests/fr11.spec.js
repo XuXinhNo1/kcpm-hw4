@@ -182,7 +182,10 @@ test(`${fr11Data.reloadPersistenceCase.id}: ${fr11Data.reloadPersistenceCase.tit
     ),
     page.reload({ waitUntil: 'domcontentloaded' }),
   ]);
-  expect(reloadResponse.ok(), 'Tải lại lịch sử trong cùng phiên phải trả HTTP 200').toBe(true);
+  expect(
+    [200, 304],
+    'Tải lại lịch sử trong cùng phiên phải trả HTTP 200 hoặc 304 (cache hợp lệ)'
+  ).toContain(reloadResponse.status());
   await expect(rows).toHaveCount(orders.length);
   for (const order of orders) {
     const row = orderRow(page, order.orderId);
