@@ -398,7 +398,9 @@ function summarizeJsonReport(reportDir) {
 function runPlaywrightCell({ specFiles, feature, browser, studentId, timestamp, reportDir }) {
   fs.mkdirSync(reportDir, { recursive: true });
   const { cmd, baseArgs } = getPlaywrightRunnerCommand();
-  const relativeSpecs = specFiles.map((f) => path.relative(ROOT_DIR, f));
+  const relativeSpecs = specFiles.map((f) =>
+    path.relative(ROOT_DIR, f).replace(/\\/g, '/')
+  );
   const args = [...baseArgs, 'test', ...relativeSpecs, `--project=${browser}`];
 
   const env = {
