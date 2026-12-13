@@ -141,7 +141,11 @@ test.describe('FR-16: Import Sản phẩm từ CSV (Web Admin)', () => {
     await expect(importButton).toBeEnabled();
   });
 
-  for (const tc of [fr16Data.singleRowImportCase, fr16Data.multiRowImportCase]) {
+  for (const tc of [
+    fr16Data.singleRowImportCase,
+    fr16Data.multiRowImportCase,
+    fr16Data.minPriceBoundaryCase,
+  ]) {
     test(`${tc.id}: ${tc.title}`, async ({ page, request }) => {
       await openAdminProductsTab(page, request);
 
@@ -442,5 +446,63 @@ test.describe('FR-16: Import Sản phẩm từ CSV (Web Admin)', () => {
     await expect(
       productsTable.getByRole('cell', { name: tc.validRowProductName, exact: true })
     ).toHaveCount(0);
+  });
+
+  test(`${fr16Data.headerOnlyCsvCase.id}: ${fr16Data.headerOnlyCsvCase.title}`, async ({
+    page,
+    request,
+  }) => {
+    const tc = fr16Data.headerOnlyCsvCase;
+    await openAdminProductsTab(page, request);
+
+    const importSection = getImportSection(page);
+    const fileInput = importSection.locator('input[type="file"]');
+
+    await fileInput.setInputFiles({
+      name: tc.fileName,
+      mimeType: 'text/csv',
+      buffer: Buffer.from(tc.csvLines.join('\n'), 'utf8'),
+    });
+
+    await expect(importSection.getByRole('table')).toHaveCount(0);
+    await expect(
+      importSection.getByRole('button', { name: /Import/i })
+    ).toBeDisabled();
+  });
+
+  test(`${fr16Data.rbacSecurityCases.userRoleForbidden.id}: ${fr16Data.rbacSecurityCases.userRoleForbidden.title}`, async ({
+    request,
+  }) => {
+    const tc = fr16Data.rbacSecurityCases.userRoleForbidden;
+    const loginRes = await request.post(`${API_BASE_URL}/api/login`, {
+      data: fr16Data.rbacSecurityCases.regularUserCredentials,
+    });
+    expect(loginRes.ok()).toBe(true);
+    const { token } = await loginRes.json();
+
+    const importRes = await request.post(`${API_BASE_URL}/api/admin/import-products`, {
+      headers: { Authorization: `Bearer ${token}` },
+      data: { products: tc.payload },
+    });
+
+    expect(
+      importRes.status(),
+      'SRS FR-12 & SEC-03 yêu cầu từ chối tài khoản role=user với HTTP 403 Forbidden'
+    ).toBe(tc.expectedStatus);
+  });
+
+  test(`${fr16Data.rbacSecurityCases.unauthenticatedUnauthorized.id}: ${fr16Data.rbacSecurityCases.unauthenticatedUnauthorized.title}`, async ({
+    request,
+  }) => {
+    const tc = fr16Data.rbacSecurityCases.unauthenticatedUnauthorized;
+
+    const importRes = await request.post(`${API_BASE_URL}/api/admin/import-products`, {
+      data: { products: tc.payload },
+    });
+
+    expect(
+      importRes.status(),
+      'SRS FR-12 & SEC-02 yêu cầu từ chối request thiếu JWT Token với HTTP 401 Unauthorized'
+    ).toBe(tc.expectedStatus);
   });
 });

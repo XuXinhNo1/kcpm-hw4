@@ -225,5 +225,62 @@
         "category_id": 1
       }
     ]
+  },
+  "minPriceBoundaryCase": {
+    "id": "TC-FR16-02",
+    "title": "Nhập thành công sản phẩm có giá tại biên hợp lệ nhỏ nhất price = 1",
+    "fileName": "boundary_price_min.csv",
+    "expectedInserted": 1,
+    "rows": [
+      {
+        "name": "Tem dán bảo vệ giá biên 1đ",
+        "price": 1,
+        "description": "Giá trị biên dưới hợp lệ nhỏ nhất",
+        "imageUrl": "https://placehold.co/300",
+        "category_id": 3
+      }
+    ]
+  },
+  "headerOnlyCsvCase": {
+    "id": "TC-FR16-10",
+    "title": "Upload file CSV chỉ có dòng header giữ nút Import ở trạng thái vô hiệu hóa",
+    "fileName": "header_only.csv",
+    "csvLines": [
+      "name,price,description,imageUrl,category_id"
+    ]
+  },
+  "rbacSecurityCases": {
+    "regularUserCredentials": {
+      "email": "test@eshop.com",
+      "password": "Test1234!"
+    },
+    "userRoleForbidden": {
+      "id": "TC-FR16-12",
+      "title": "Ngăn chặn tài khoản User thường gọi API POST /api/admin/import-products (HTTP 403)",
+      "expectedStatus": 403,
+      "payload": [
+        {
+          "name": "Sản phẩm import trái phép bởi User thường",
+          "price": 100000,
+          "description": "Kiểm thử phân quyền RBAC FR-12",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": 1
+        }
+      ]
+    },
+    "unauthenticatedUnauthorized": {
+      "id": "TC-FR16-13",
+      "title": "Ngăn chặn request không kèm JWT Token gọi API POST /api/admin/import-products (HTTP 401)",
+      "expectedStatus": 401,
+      "payload": [
+        {
+          "name": "Sản phẩm import không có token",
+          "price": 100000,
+          "description": "Kiểm thử xác thực JWT SEC-02",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": 1
+        }
+      ]
+    }
   }
 }
