@@ -8,6 +8,8 @@ node_modules/
 test-results/
 playwright-report/
 blob-report/
+reports/*/trace/
+reports/all-all/
 
 # Submission archives
 *.zip

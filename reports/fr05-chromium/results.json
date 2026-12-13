@@ -1,0 +1,1134 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\project\\Testing\\HW4\\hw4\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/fr05.spec.js",
+      "--project=chromium"
+    ],
+    "configFile": "D:\\project\\Testing\\HW4\\hw4\\playwright.config.js",
+    "rootDir": "D:/project/Testing/HW4/hw4/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "runBy": "Run by: 23120045",
+      "studentId": "23120045",
+      "timestamp": "2026-12-13T19:29:41.315Z",
+      "feature": "fr05",
+      "browser": "chromium",
+      "webBaseUrl": "http://localhost:5173",
+      "adminBaseUrl": "http://localhost:5174",
+      "apiBaseUrl": "http://localhost:3000",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr05-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T19:29:41.315Z",
+          "feature": "fr05",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr05-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T19:29:41.315Z",
+          "feature": "fr05",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr05-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T19:29:41.315Z",
+          "feature": "fr05",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T19:29:41.315Z",
+          "feature": "fr05",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "snapshotDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "headless": true,
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "actionTimeout": 10000,
+          "navigationTimeout": 15000,
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr05-chromium",
+          "open": "never",
+          "title": "Run by: 23120045 | FR05 (chromium) | 2026-12-13T19:29:41.315Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr05-chromium\\results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr05.spec.js",
+      "file": "fr05.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-05: Xem danh sách & Tìm kiếm sản phẩm (Web Frontend)",
+          "file": "fr05.spec.js",
+          "line": 26,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-FR05-01: Hiển thị danh sách tất cả sản phẩm mặc định dạng lưới khi tải trang chủ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1982,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:44.633Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-76250f41e86cd917ece4",
+              "file": "fr05.spec.js",
+              "line": 38,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-02A: Tìm kiếm theo tên đầy đủ sản phẩm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 852,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:47.077Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-3a4b03c5fd03cf5dd9ca",
+              "file": "fr05.spec.js",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "TC-FR05-02: Tìm kiếm theo từ khóa con (iPhone)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 847,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:47.941Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-36160564e29b01cf3e00",
+              "file": "fr05.spec.js",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "TC-FR05-02B: Tìm kiếm theo từ khóa con khớp nhiều sản phẩm (Pro)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 799,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:48.797Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-db6476924cc4fa2e5048",
+              "file": "fr05.spec.js",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "TC-FR05-03A: Tìm kiếm không phân biệt hoa/thường với chữ thường (samsung)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 808,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:49.607Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-5cc8605972705986fe0f",
+              "file": "fr05.spec.js",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "TC-FR05-03B: Tìm kiếm không phân biệt hoa/thường với chữ hoa (IPHONE)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 757,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:50.425Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-57e4d3278da7b3b00ee9",
+              "file": "fr05.spec.js",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "TC-FR05-04: Tìm kiếm bằng tiếng Việt có dấu (Bàn phím)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 851,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:51.189Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-6ccf020a81b69a965e3f",
+              "file": "fr05.spec.js",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "TC-FR05-05: Tìm kiếm tại biên dưới độ dài từ khóa L = 1 (i)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 849,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:52.050Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-fa5d0e8e75b68cb7fbaa",
+              "file": "fr05.spec.js",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "TC-FR05-06: Xóa từ khóa tìm kiếm và khôi phục toàn bộ danh sách sản phẩm mặc định",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 769,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:52.909Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-81a6fb58331c29d43d91",
+              "file": "fr05.spec.js",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-07: Tìm kiếm từ khóa không có kết quả hiển thị thông báo Empty State phù hợp",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7924,
+                      "error": {
+                        "message": "Error: SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first()\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first()\u001b[22m\n",
+                        "stack": "Error: SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first()\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first()\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:130:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 7,
+                          "line": 130
+                        },
+                        "snippet": " \u001b[90m 128 |\u001b[39m       emptyStateText\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m\n \u001b[90m 129 |\u001b[39m       \u001b[32m'SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 132 |\u001b[39m\n \u001b[90m 133 |\u001b[39m   test(\u001b[32m`${fr05Data.loadingStateCase.id}: ${fr05Data.loadingStateCase.title}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 7,
+                            "line": 130
+                          },
+                          "message": "Error: SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first()\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').getByText(/không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống/i).first()\u001b[22m\n\n\n \u001b[90m 128 |\u001b[39m       emptyStateText\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m\n \u001b[90m 129 |\u001b[39m       \u001b[32m'SRS FR-05/FR-24 yêu cầu hiển thị thông báo Empty State thân thiện khi không có kết quả tìm kiếm'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 132 |\u001b[39m\n \u001b[90m 133 |\u001b[39m   test(\u001b[32m`${fr05Data.loadingStateCase.id}: ${fr05Data.loadingStateCase.title}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:130:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:29:53.685Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-d7385-ông-báo-Empty-State-phù-hợp-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-d7385-ông-báo-Empty-State-phù-hợp-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-d7385-ông-báo-Empty-State-phù-hợp-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 7,
+                        "line": 130
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-34f31ebda88853183df9",
+              "file": "fr05.spec.js",
+              "line": 106,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-14: Hiển thị trạng thái loading khi đang chờ phản hồi tải dữ liệu tìm kiếm",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 3562,
+                      "error": {
+                        "message": "Error: route.continue: Route is already handled!",
+                        "stack": "Error: route.continue: Route is already handled!\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:152:27",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 27,
+                          "line": 152
+                        },
+                        "snippet": " \u001b[90m 150 |\u001b[39m       markIntercepted()\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m       \u001b[36mawait\u001b[39m requestGate\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m       \u001b[36mawait\u001b[39m route\u001b[33m.\u001b[39mcontinue()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m\n \u001b[90m 155 |\u001b[39m     \u001b[36mconst\u001b[39m responsePromise \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mwaitForResponse("
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 27,
+                            "line": 152
+                          },
+                          "message": "Error: route.continue: Route is already handled!\n\n \u001b[90m 150 |\u001b[39m       markIntercepted()\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m       \u001b[36mawait\u001b[39m requestGate\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m       \u001b[36mawait\u001b[39m route\u001b[33m.\u001b[39mcontinue()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m\n \u001b[90m 155 |\u001b[39m     \u001b[36mconst\u001b[39m responsePromise \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mwaitForResponse(\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:152:27\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 9,
+                            "line": 173
+                          },
+                          "message": "Error: SRS FR-05 yêu cầu hiển thị trạng thái loading trong lúc đang tải dữ liệu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main [role=\"status\"], main [aria-busy=\"true\"], main .animate-spin, main [data-testid=\"loading\"]').or(locator('main').getByText(/đang tải|loading/i)).first()\nExpected: visible\nTimeout: 2500ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - SRS FR-05 yêu cầu hiển thị trạng thái loading trong lúc đang tải dữ liệu locator('main [role=\"status\"], main [aria-busy=\"true\"], main .animate-spin, main [data-testid=\"loading\"]').or(locator('main').getByText(/đang tải|loading/i)).first() with timeout 2500ms\u001b[22m\n\u001b[2m  - waiting for locator('main [role=\"status\"], main [aria-busy=\"true\"], main .animate-spin, main [data-testid=\"loading\"]').or(locator('main').getByText(/đang tải|loading/i)).first()\u001b[22m\n\n\n \u001b[90m 171 |\u001b[39m         loadingIndicator\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m\n \u001b[90m 172 |\u001b[39m         \u001b[32m'SRS FR-05 yêu cầu hiển thị trạng thái loading trong lúc đang tải dữ liệu'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 173 |\u001b[39m       )\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m2500\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 174 |\u001b[39m     } \u001b[36mfinally\u001b[39m {\n \u001b[90m 175 |\u001b[39m       releaseRequest()\u001b[33m;\u001b[39m\n \u001b[90m 176 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39munroute(\u001b[32m'**/api/products?search=*'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:173:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:30:03.039Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-2a227-ản-hồi-tải-dữ-liệu-tìm-kiếm-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-2a227-ản-hồi-tải-dữ-liệu-tìm-kiếm-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-2a227-ản-hồi-tải-dữ-liệu-tìm-kiếm-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 27,
+                        "line": 152
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-4e217b53dd8f56734571",
+              "file": "fr05.spec.js",
+              "line": 133,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-11: Định dạng giá sản phẩm đúng phân cách hàng nghìn và đơn vị ₫",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8085,
+                      "error": {
+                        "message": "Error: Sản phẩm #1: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng VND\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main .grid > div').first().locator('p')\nExpected substring: not \u001b[32m\"VND\"\u001b[39m\nReceived string: \u001b[31m\"30,000,000 \u001b[7mVND\u001b[27m\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Sản phẩm #1: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng VND locator('main .grid > div').first().locator('p') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div').first().locator('p')\u001b[22m\n\u001b[2m    17 × locator resolved to <p class=\"text-red-500 font-bold mb-2\">30,000,000 VND</p>\u001b[22m\n\u001b[2m       - unexpected value \"30,000,000 VND\"\u001b[22m\n",
+                        "stack": "Error: Sản phẩm #1: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng VND\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main .grid > div').first().locator('p')\nExpected substring: not \u001b[32m\"VND\"\u001b[39m\nReceived string: \u001b[31m\"30,000,000 \u001b[7mVND\u001b[27m\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Sản phẩm #1: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng VND locator('main .grid > div').first().locator('p') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div').first().locator('p')\u001b[22m\n\u001b[2m    17 × locator resolved to <p class=\"text-red-500 font-bold mb-2\">30,000,000 VND</p>\u001b[22m\n\u001b[2m       - unexpected value \"30,000,000 VND\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:198:13",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 13,
+                          "line": 198
+                        },
+                        "snippet": " \u001b[90m 196 |\u001b[39m         priceLocator\u001b[33m,\u001b[39m\n \u001b[90m 197 |\u001b[39m         \u001b[32m`Sản phẩm #${i + 1}: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng ${tc.forbiddenCurrencyText}`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 198 |\u001b[39m       )\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(tc\u001b[33m.\u001b[39mforbiddenCurrencyText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 199 |\u001b[39m       \u001b[36mawait\u001b[39m expect(\n \u001b[90m 200 |\u001b[39m         priceLocator\u001b[33m,\u001b[39m\n \u001b[90m 201 |\u001b[39m         \u001b[32m`Sản phẩm #${i + 1}: giá phải đúng định dạng phân cách hàng nghìn kèm ký hiệu ₫`\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 13,
+                            "line": 198
+                          },
+                          "message": "Error: Sản phẩm #1: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng VND\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main .grid > div').first().locator('p')\nExpected substring: not \u001b[32m\"VND\"\u001b[39m\nReceived string: \u001b[31m\"30,000,000 \u001b[7mVND\u001b[27m\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Sản phẩm #1: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng VND locator('main .grid > div').first().locator('p') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div').first().locator('p')\u001b[22m\n\u001b[2m    17 × locator resolved to <p class=\"text-red-500 font-bold mb-2\">30,000,000 VND</p>\u001b[22m\n\u001b[2m       - unexpected value \"30,000,000 VND\"\u001b[22m\n\n\n \u001b[90m 196 |\u001b[39m         priceLocator\u001b[33m,\u001b[39m\n \u001b[90m 197 |\u001b[39m         \u001b[32m`Sản phẩm #${i + 1}: SRS FR-05/FR-21 yêu cầu dùng ký hiệu ₫, không dùng ${tc.forbiddenCurrencyText}`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 198 |\u001b[39m       )\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(tc\u001b[33m.\u001b[39mforbiddenCurrencyText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 199 |\u001b[39m       \u001b[36mawait\u001b[39m expect(\n \u001b[90m 200 |\u001b[39m         priceLocator\u001b[33m,\u001b[39m\n \u001b[90m 201 |\u001b[39m         \u001b[32m`Sản phẩm #${i + 1}: giá phải đúng định dạng phân cách hàng nghìn kèm ký hiệu ₫`\u001b[39m\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:198:13\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:30:07.983Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-9f7a6-cách-hàng-nghìn-và-đơn-vị-₫-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-9f7a6-cách-hàng-nghìn-và-đơn-vị-₫-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-9f7a6-cách-hàng-nghìn-và-đơn-vị-₫-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 13,
+                        "line": 198
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-62e62b4980184fe2ef7f",
+              "file": "fr05.spec.js",
+              "line": 185,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-12: Ảnh sản phẩm hiển thị đầy đủ và có thuộc tính alt mô tả không rỗng",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8092,
+                      "error": {
+                        "message": "Error: Ảnh sản phẩm #1: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main .grid > div img').first()\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Ảnh sản phẩm #1: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng locator('main .grid > div img').first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div img').first()\u001b[22m\n\u001b[2m    18 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=iPhone+15\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: Ảnh sản phẩm #1: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main .grid > div img').first()\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Ảnh sản phẩm #1: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng locator('main .grid > div img').first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div img').first()\u001b[22m\n\u001b[2m    18 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=iPhone+15\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:221:9",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 9,
+                          "line": 221
+                        },
+                        "snippet": " \u001b[90m 219 |\u001b[39m         img\u001b[33m,\u001b[39m\n \u001b[90m 220 |\u001b[39m         \u001b[32m`Ảnh sản phẩm #${i + 1}: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 221 |\u001b[39m       )\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'alt'\u001b[39m\u001b[33m,\u001b[39m altPattern)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 222 |\u001b[39m     }\n \u001b[90m 223 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 224 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 9,
+                            "line": 221
+                          },
+                          "message": "Error: Ảnh sản phẩm #1: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main .grid > div img').first()\nExpected pattern: \u001b[32m/\\S+/\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - Ảnh sản phẩm #1: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng locator('main .grid > div img').first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div img').first()\u001b[22m\n\u001b[2m    18 × locator resolved to <img alt=\"\" class=\"w-full h-48 object-cover mb-4 rounded\" src=\"https://placehold.co/300x300/png?text=iPhone+15\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n \u001b[90m 219 |\u001b[39m         img\u001b[33m,\u001b[39m\n \u001b[90m 220 |\u001b[39m         \u001b[32m`Ảnh sản phẩm #${i + 1}: SRS FR-05/FR-24 yêu cầu thuộc tính alt mô tả không được rỗng`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 221 |\u001b[39m       )\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'alt'\u001b[39m\u001b[33m,\u001b[39m altPattern)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 222 |\u001b[39m     }\n \u001b[90m 223 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 224 |\u001b[39m\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:221:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:30:17.488Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-357c5-c-tính-alt-mô-tả-không-rỗng-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-357c5-c-tính-alt-mô-tả-không-rỗng-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-357c5-c-tính-alt-mô-tả-không-rỗng-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 9,
+                        "line": 221
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-f063d5f036f61f866af9",
+              "file": "fr05.spec.js",
+              "line": 206,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-13: Trang chủ chỉ có đúng 1 thẻ h1 duy nhất với tiêu đề mô tả nội dung trang",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7784,
+                      "error": {
+                        "message": "Error: SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('heading', { level: 1 })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM getByRole('heading', { level: 1 }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    18 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+                        "stack": "Error: SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('heading', { level: 1 })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM getByRole('heading', { level: 1 }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    18 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:234:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 7,
+                          "line": 234
+                        },
+                        "snippet": " \u001b[90m 232 |\u001b[39m       h1Headings\u001b[33m,\u001b[39m\n \u001b[90m 233 |\u001b[39m       \u001b[32m'SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 234 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveCount(tc\u001b[33m.\u001b[39mexpectedH1Count)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 235 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 236 |\u001b[39m\n \u001b[90m 237 |\u001b[39m   test(\u001b[32m`${fr05Data.securityCases.sqliBypass.id}: ${fr05Data.securityCases.sqliBypass.title}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 7,
+                            "line": 234
+                          },
+                          "message": "Error: SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('heading', { level: 1 })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM getByRole('heading', { level: 1 }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    18 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n \u001b[90m 232 |\u001b[39m       h1Headings\u001b[33m,\u001b[39m\n \u001b[90m 233 |\u001b[39m       \u001b[32m'SRS FR-05/FR-21 yêu cầu trang chủ chỉ có đúng 1 thẻ <h1> duy nhất trong DOM'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 234 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveCount(tc\u001b[33m.\u001b[39mexpectedH1Count)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 235 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 236 |\u001b[39m\n \u001b[90m 237 |\u001b[39m   test(\u001b[32m`${fr05Data.securityCases.sqliBypass.id}: ${fr05Data.securityCases.sqliBypass.title}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:234:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:30:26.716Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-3c147-iêu-đề-mô-tả-nội-dung-trang-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-3c147-iêu-đề-mô-tả-nội-dung-trang-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-3c147-iêu-đề-mô-tả-nội-dung-trang-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 7,
+                        "line": 234
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-155dddef30f67a218fa4",
+              "file": "fr05.spec.js",
+              "line": 225,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-08: Chống SQL Injection dạng vượt điều kiện OR trên ô tìm kiếm",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7912,
+                      "error": {
+                        "message": "Error: SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main .grid > div')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi locator('main .grid > div') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div')\u001b[22m\n\u001b[2m    17 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n",
+                        "stack": "Error: SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main .grid > div')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi locator('main .grid > div') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div')\u001b[22m\n\u001b[2m    17 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:259:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 7,
+                          "line": 259
+                        },
+                        "snippet": " \u001b[90m 257 |\u001b[39m       productCards\u001b[33m,\u001b[39m\n \u001b[90m 258 |\u001b[39m       \u001b[32m'SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 259 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveCount(tc\u001b[33m.\u001b[39mexpectedCount)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 260 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 261 |\u001b[39m\n \u001b[90m 262 |\u001b[39m   test(\u001b[32m`${fr05Data.securityCases.sqliSyntaxCrash.id}: ${fr05Data.securityCases.sqliSyntaxCrash.title}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 7,
+                            "line": 259
+                          },
+                          "message": "Error: SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main .grid > div')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m5\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi locator('main .grid > div') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('main .grid > div')\u001b[22m\n\u001b[2m    17 × locator resolved to 5 elements\u001b[22m\n\u001b[2m       - unexpected value \"5\"\u001b[22m\n\n\n \u001b[90m 257 |\u001b[39m       productCards\u001b[33m,\u001b[39m\n \u001b[90m 258 |\u001b[39m       \u001b[32m'SEC-05 yêu cầu dùng Parameterized Query, không trả toàn bộ danh sách sản phẩm khi gặp payload SQLi'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 259 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveCount(tc\u001b[33m.\u001b[39mexpectedCount)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 260 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 261 |\u001b[39m\n \u001b[90m 262 |\u001b[39m   test(\u001b[32m`${fr05Data.securityCases.sqliSyntaxCrash.id}: ${fr05Data.securityCases.sqliSyntaxCrash.title}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:259:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:30:35.564Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-dfaa4-iều-kiện-OR-trên-ô-tìm-kiếm-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-dfaa4-iều-kiện-OR-trên-ô-tìm-kiếm-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-dfaa4-iều-kiện-OR-trên-ô-tìm-kiếm-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 7,
+                        "line": 259
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-0c45633d51c0002c9a5c",
+              "file": "fr05.spec.js",
+              "line": 237,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-09: Xử lý an toàn ký tự nháy đơn, không trả HTTP 500 hoặc lộ lỗi SQLite",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1168,
+                      "error": {
+                        "message": "Error: SEC-05 yêu cầu xử lý an toàn ký tự nháy đơn, không trả HTTP 500\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                        "stack": "Error: SEC-05 yêu cầu xử lý an toàn ký tự nháy đơn, không trả HTTP 500\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:282:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 7,
+                          "line": 282
+                        },
+                        "snippet": " \u001b[90m 280 |\u001b[39m       searchResponse\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m\n \u001b[90m 281 |\u001b[39m       \u001b[32m'SEC-05 yêu cầu xử lý an toàn ký tự nháy đơn, không trả HTTP 500'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 282 |\u001b[39m     )\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedStatus)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 283 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'main'\u001b[39m))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 284 |\u001b[39m       \u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mforbiddenErrorPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m)\n \u001b[90m 285 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 7,
+                            "line": 282
+                          },
+                          "message": "Error: SEC-05 yêu cầu xử lý an toàn ký tự nháy đơn, không trả HTTP 500\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n \u001b[90m 280 |\u001b[39m       searchResponse\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m\n \u001b[90m 281 |\u001b[39m       \u001b[32m'SEC-05 yêu cầu xử lý an toàn ký tự nháy đơn, không trả HTTP 500'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 282 |\u001b[39m     )\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedStatus)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 283 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'main'\u001b[39m))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 284 |\u001b[39m       \u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mforbiddenErrorPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m)\n \u001b[90m 285 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:282:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:30:44.587Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-ef351-HTTP-500-hoặc-lộ-lỗi-SQLite-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-ef351-HTTP-500-hoặc-lộ-lỗi-SQLite-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-ef351-HTTP-500-hoặc-lộ-lỗi-SQLite-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 7,
+                        "line": 282
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-b643a888791ea091ab4b",
+              "file": "fr05.spec.js",
+              "line": 262,
+              "column": 3
+            },
+            {
+              "title": "TC-FR05-10: Escape an toàn thẻ HTML/XSS trong từ khóa tìm kiếm, không render DOM độc hại",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8259,
+                      "error": {
+                        "message": "Error: SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#xss-probe')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại locator('#xss-probe') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#xss-probe')\u001b[22m\n\u001b[2m    18 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                        "stack": "Error: SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#xss-probe')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại locator('#xss-probe') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#xss-probe')\u001b[22m\n\u001b[2m    18 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:308:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                          "column": 7,
+                          "line": 308
+                        },
+                        "snippet": " \u001b[90m 306 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(tc\u001b[33m.\u001b[39mforbiddenProbeSelector)\u001b[33m,\u001b[39m\n \u001b[90m 307 |\u001b[39m       \u001b[32m'SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 308 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 309 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 310 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 311 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                            "column": 7,
+                            "line": 308
+                          },
+                          "message": "Error: SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#xss-probe')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại locator('#xss-probe') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#xss-probe')\u001b[22m\n\u001b[2m    18 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n \u001b[90m 306 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(tc\u001b[33m.\u001b[39mforbiddenProbeSelector)\u001b[33m,\u001b[39m\n \u001b[90m 307 |\u001b[39m       \u001b[32m'SRS FR-05 & SEC-04 yêu cầu escape từ khóa tìm kiếm, không render thẻ HTML độc hại'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 308 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 309 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 310 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 311 |\u001b[39m\n\u001b[2m    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js:308:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T19:30:46.987Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-bf461-ếm-không-render-DOM-độc-hại-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-bf461-ếm-không-render-DOM-độc-hại-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr05-chromium\\fr05-FR-05-Xem-danh-sách-T-bf461-ếm-không-render-DOM-độc-hại-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr05.spec.js",
+                        "column": 7,
+                        "line": 308
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fee609223c279987cd8d-4f21f00ec17b98002ad1",
+              "file": "fr05.spec.js",
+              "line": 288,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T19:29:43.688Z",
+    "duration": 71969.38,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  },
+  "runAttribution": {
+    "runBy": "Run by: 23120045",
+    "studentId": "23120045",
+    "timestamp": "2026-12-13T19:29:41.315Z",
+    "feature": "fr05",
+    "featureCode": "FR-05",
+    "browser": "chromium"
+  }
+}

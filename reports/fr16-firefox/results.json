@@ -1,0 +1,1161 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\project\\Testing\\HW4\\hw4\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/fr16.spec.js",
+      "--project=firefox"
+    ],
+    "configFile": "D:\\project\\Testing\\HW4\\hw4\\playwright.config.js",
+    "rootDir": "D:/project/Testing/HW4/hw4/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "runBy": "Run by: 23120045",
+      "studentId": "23120045",
+      "timestamp": "2026-12-13T17:25:59.146Z",
+      "feature": "fr16",
+      "browser": "firefox",
+      "webBaseUrl": "http://localhost:5173",
+      "adminBaseUrl": "http://localhost:5174",
+      "apiBaseUrl": "http://localhost:3000",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr16-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:25:59.146Z",
+          "feature": "fr16",
+          "browser": "firefox",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr16-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:25:59.146Z",
+          "feature": "fr16",
+          "browser": "firefox",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr16-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:25:59.146Z",
+          "feature": "fr16",
+          "browser": "firefox",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:25:59.146Z",
+          "feature": "fr16",
+          "browser": "firefox",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "snapshotDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "headless": true,
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "actionTimeout": 10000,
+          "navigationTimeout": 15000,
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr16-firefox",
+          "open": "never",
+          "title": "Run by: 23120045 | FR16 (firefox) | 2026-12-13T17:25:59.146Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr16-firefox\\results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr16.spec.js",
+      "file": "fr16.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-16: Import Sản phẩm từ CSV (Web Admin)",
+          "file": "fr16.spec.js",
+          "line": 73,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-FR16-14: Liên kết tải file CSV mẫu hiển thị đúng tên file và cấu trúc 5 cột chuẩn",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5848,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:01.017Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-1e66074d17c16e3d3868",
+              "file": "fr16.spec.js",
+              "line": 74,
+              "column": 3
+            },
+            {
+              "title": "TC-FR16-01A: Xem trước dữ liệu CSV hiển thị đúng 5 cột và giá trị từng dòng trước khi nhập",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5224,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:07.431Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-ab5585c9ba114432c37d",
+              "file": "fr16.spec.js",
+              "line": 103,
+              "column": 3
+            },
+            {
+              "title": "TC-FR16-01B: Nhập thành công 1 dòng sản phẩm hợp lệ từ CSV và xác minh dữ liệu đọc lại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4607,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:12.672Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-ad1f1b5096c9637504fc",
+              "file": "fr16.spec.js",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-01: Nhập thành công nhiều dòng sản phẩm hợp lệ từ CSV (gồm tiếng Việt UTF-8) và xác minh dữ liệu đọc lại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4893,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:17.286Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-f9bcc897f2c01c241653",
+              "file": "fr16.spec.js",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-02: Nhập thành công sản phẩm có giá tại biên hợp lệ nhỏ nhất price = 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4958,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:22.191Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-d38a755d3bb61f30259a",
+              "file": "fr16.spec.js",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-04: Xem trước CSV có tên sản phẩm chứa dấu phẩy bọc trong dấu nháy kép giữ nguyên đúng 5 cột (RFC 4180)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 11901,
+                      "error": {
+                        "message": "Error: Dòng 1, cột \"name\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first()\nExpected: \u001b[32m\"Bàn phím cơ\u001b[7m, RGB Silent Switch\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m\\\"\u001b[27mBàn phím cơ\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Dòng 1, cột \"name\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180 locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first()\u001b[22m\n\u001b[2m    17 × locator resolved to <td class=\"p-1 border\">\"Bàn phím cơ</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"Bàn phím cơ\"\u001b[22m\n",
+                        "stack": "Error: Dòng 1, cột \"name\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first()\nExpected: \u001b[32m\"Bàn phím cơ\u001b[7m, RGB Silent Switch\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m\\\"\u001b[27mBàn phím cơ\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Dòng 1, cột \"name\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180 locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first()\u001b[22m\n\u001b[2m    17 × locator resolved to <td class=\"p-1 border\">\"Bàn phím cơ</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"Bàn phím cơ\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:265:13",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 13,
+                          "line": 265
+                        },
+                        "snippet": " \u001b[90m 263 |\u001b[39m             cells\u001b[33m.\u001b[39mnth(col)\u001b[33m,\u001b[39m\n \u001b[90m 264 |\u001b[39m             \u001b[32m`Dòng ${i + 1}, cột \"${colName}\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 265 |\u001b[39m           )\u001b[33m.\u001b[39mtoHaveText(expectedRow[colName])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 266 |\u001b[39m         }\n \u001b[90m 267 |\u001b[39m       }\n \u001b[90m 268 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 13,
+                            "line": 265
+                          },
+                          "message": "Error: Dòng 1, cột \"name\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first()\nExpected: \u001b[32m\"Bàn phím cơ\u001b[7m, RGB Silent Switch\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m\\\"\u001b[27mBàn phím cơ\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Dòng 1, cột \"name\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180 locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first() with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').first()\u001b[22m\n\u001b[2m    17 × locator resolved to <td class=\"p-1 border\">\"Bàn phím cơ</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"Bàn phím cơ\"\u001b[22m\n\n\n  263 |             cells.nth(col),\n  264 |             `Dòng ${i + 1}, cột \"${colName}\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180`\n> 265 |           ).toHaveText(expectedRow[colName]);\n      |             ^\n  266 |         }\n  267 |       }\n  268 |     });\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:265:13"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:27.161Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-0e278-nguyên-đúng-5-cột-RFC-4180--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-0e278-nguyên-đúng-5-cột-RFC-4180--firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-0e278-nguyên-đúng-5-cột-RFC-4180--firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 13,
+                        "line": 265
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-969f0785a880ed79cf84",
+              "file": "fr16.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-04B: Xem trước CSV có mô tả chứa dấu phẩy và dấu nháy kép thoát theo RFC 4180 giữ nguyên đúng 5 cột",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14088,
+                      "error": {
+                        "message": "Error: Dòng 1, cột \"description\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2)\nExpected: \u001b[32m\"Âm thanh \\\"Hi-Res\\\"\u001b[7m, chống ồn chủ động\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m\\\"\u001b[27mÂm thanh \u001b[7m\\\"\u001b[27m\\\"Hi-Res\\\"\u001b[7m\\\"\u001b[27m\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Dòng 1, cột \"description\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180 locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2)\u001b[22m\n\u001b[2m    17 × locator resolved to <td class=\"p-1 border\">\"Âm thanh \"\"Hi-Res\"\"</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"Âm thanh \"\"Hi-Res\"\"\"\u001b[22m\n",
+                        "stack": "Error: Dòng 1, cột \"description\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2)\nExpected: \u001b[32m\"Âm thanh \\\"Hi-Res\\\"\u001b[7m, chống ồn chủ động\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m\\\"\u001b[27mÂm thanh \u001b[7m\\\"\u001b[27m\\\"Hi-Res\\\"\u001b[7m\\\"\u001b[27m\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Dòng 1, cột \"description\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180 locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2)\u001b[22m\n\u001b[2m    17 × locator resolved to <td class=\"p-1 border\">\"Âm thanh \"\"Hi-Res\"\"</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"Âm thanh \"\"Hi-Res\"\"\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:265:13",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 13,
+                          "line": 265
+                        },
+                        "snippet": " \u001b[90m 263 |\u001b[39m             cells\u001b[33m.\u001b[39mnth(col)\u001b[33m,\u001b[39m\n \u001b[90m 264 |\u001b[39m             \u001b[32m`Dòng ${i + 1}, cột \"${colName}\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 265 |\u001b[39m           )\u001b[33m.\u001b[39mtoHaveText(expectedRow[colName])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 266 |\u001b[39m         }\n \u001b[90m 267 |\u001b[39m       }\n \u001b[90m 268 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 13,
+                            "line": 265
+                          },
+                          "message": "Error: Dòng 1, cột \"description\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2)\nExpected: \u001b[32m\"Âm thanh \\\"Hi-Res\\\"\u001b[7m, chống ồn chủ động\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m\\\"\u001b[27mÂm thanh \u001b[7m\\\"\u001b[27m\\\"Hi-Res\\\"\u001b[7m\\\"\u001b[27m\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Dòng 1, cột \"description\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180 locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('table').locator('tbody tr').first().getByRole('cell').nth(2)\u001b[22m\n\u001b[2m    17 × locator resolved to <td class=\"p-1 border\">\"Âm thanh \"\"Hi-Res\"\"</td>\u001b[22m\n\u001b[2m       - unexpected value \"\"Âm thanh \"\"Hi-Res\"\"\"\u001b[22m\n\n\n  263 |             cells.nth(col),\n  264 |             `Dòng ${i + 1}, cột \"${colName}\" phải giữ nguyên giá trị đúng theo chuẩn RFC 4180`\n> 265 |           ).toHaveText(expectedRow[colName]);\n      |             ^\n  266 |         }\n  267 |       }\n  268 |     });\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:265:13"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:40.699Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-67a70--4180-giữ-nguyên-đúng-5-cột-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-67a70--4180-giữ-nguyên-đúng-5-cột-firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-67a70--4180-giữ-nguyên-đúng-5-cột-firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 13,
+                        "line": 265
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-88a83d65ea28a166a0eb",
+              "file": "fr16.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-09: Từ chối tệp không phải phần mở rộng .csv và ràng buộc thuộc tính accept trên input file",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13349,
+                      "error": {
+                        "message": "Error: SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]')\nExpected pattern: \u001b[32m/\\.csv/i\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\") locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]')\u001b[22m\n\u001b[2m    17 × locator resolved to <input type=\"file\" class=\"border p-2 rounded bg-white flex-1 text-sm\"/>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                        "stack": "Error: SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]')\nExpected pattern: \u001b[32m/\\.csv/i\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\") locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]')\u001b[22m\n\u001b[2m    17 × locator resolved to <input type=\"file\" class=\"border p-2 rounded bg-white flex-1 text-sm\"/>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:284:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 7,
+                          "line": 284
+                        },
+                        "snippet": " \u001b[90m 282 |\u001b[39m       fileInput\u001b[33m,\u001b[39m\n \u001b[90m 283 |\u001b[39m       \u001b[32m'SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\")'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 284 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'accept'\u001b[39m\u001b[33m,\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mexpectedAcceptPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 285 |\u001b[39m\n \u001b[90m 286 |\u001b[39m     \u001b[36mawait\u001b[39m fileInput\u001b[33m.\u001b[39msetInputFiles({\n \u001b[90m 287 |\u001b[39m       name\u001b[33m:\u001b[39m tc\u001b[33m.\u001b[39mfileName\u001b[33m,\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 7,
+                            "line": 284
+                          },
+                          "message": "Error: SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]')\nExpected pattern: \u001b[32m/\\.csv/i\u001b[39m\nReceived string:  \u001b[31m\"\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\") locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).locator('input[type=\"file\"]')\u001b[22m\n\u001b[2m    17 × locator resolved to <input type=\"file\" class=\"border p-2 rounded bg-white flex-1 text-sm\"/>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  282 |       fileInput,\n  283 |       'SRS FR-16 yêu cầu chỉ chấp nhận file có phần mở rộng .csv (thuộc tính accept=\".csv\")'\n> 284 |     ).toHaveAttribute('accept', new RegExp(tc.expectedAcceptPattern, 'i'));\n      |       ^\n  285 |\n  286 |     await fileInput.setInputFiles({\n  287 |       name: tc.fileName,\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:284:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:26:56.983Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-787a1-tính-accept-trên-input-file-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-787a1-tính-accept-trên-input-file-firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-787a1-tính-accept-trên-input-file-firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 7,
+                        "line": 284
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-2e871fff7a49e7cfeaea",
+              "file": "fr16.spec.js",
+              "line": 271,
+              "column": 3
+            },
+            {
+              "title": "TC-FR16-10B: Từ chối file CSV có dòng header sai chuẩn name,price,description,imageUrl,category_id",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14107,
+                      "error": {
+                        "message": "Error: SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i })\nExpected: disabled\nReceived: enabled\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i })\u001b[22m\n\u001b[2m    17 × locator resolved to <button class=\"bg-blue-600 text-white px-4 py-2 rounded disabled:opacity-50 whitespace-nowrap\">Import 1 sản phẩm</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n",
+                        "stack": "Error: SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i })\nExpected: disabled\nReceived: enabled\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i })\u001b[22m\n\u001b[2m    17 × locator resolved to <button class=\"bg-blue-600 text-white px-4 py-2 rounded disabled:opacity-50 whitespace-nowrap\">Import 1 sản phẩm</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:319:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 7,
+                          "line": 319
+                        },
+                        "snippet": " \u001b[90m 317 |\u001b[39m       importButton\u001b[33m,\u001b[39m\n \u001b[90m 318 |\u001b[39m       \u001b[32m'SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 319 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 320 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\n \u001b[90m 321 |\u001b[39m       importSection\u001b[33m,\u001b[39m\n \u001b[90m 322 |\u001b[39m       \u001b[32m'Hệ thống phải thông báo lỗi khi dòng header CSV không đúng chuẩn'\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 7,
+                            "line": 319
+                          },
+                          "message": "Error: SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i })\nExpected: disabled\nReceived: enabled\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-blue-50').filter({ has: getByRole('heading', { name: /Import sản phẩm từ CSV/i }) }).getByRole('button', { name: /Import/i })\u001b[22m\n\u001b[2m    17 × locator resolved to <button class=\"bg-blue-600 text-white px-4 py-2 rounded disabled:opacity-50 whitespace-nowrap\">Import 1 sản phẩm</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n\n\n  317 |       importButton,\n  318 |       'SRS FR-16 yêu cầu dòng đầu tiên đúng header chuẩn; không được cho phép Import khi header sai'\n> 319 |     ).toBeDisabled();\n      |       ^\n  320 |     await expect(\n  321 |       importSection,\n  322 |       'Hệ thống phải thông báo lỗi khi dòng header CSV không đúng chuẩn'\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:319:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:27:13.261Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-f26d9-iption-imageUrl-category-id-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-f26d9-iption-imageUrl-category-id-firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-f26d9-iption-imageUrl-category-id-firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 7,
+                        "line": 319
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-8372ecaf4e1f6a676fcc",
+              "file": "fr16.spec.js",
+              "line": 299,
+              "column": 3
+            },
+            {
+              "title": "TC-FR16-06: Từ chối nhập sản phẩm có giá bằng 0 và không lưu vào CSDL",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7452,
+                      "error": {
+                        "message": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m10\u001b[39m",
+                        "stack": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m10\u001b[39m\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:365:9",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 9,
+                          "line": 365
+                        },
+                        "snippet": " \u001b[90m 363 |\u001b[39m         afterProducts\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m\n \u001b[90m 364 |\u001b[39m         \u001b[32m'SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 365 |\u001b[39m       )\u001b[33m.\u001b[39mtoBe(beforeProducts\u001b[33m.\u001b[39mlength)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 366 |\u001b[39m\n \u001b[90m 367 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mforbiddenProductName) {\n \u001b[90m 368 |\u001b[39m         \u001b[36mconst\u001b[39m persisted \u001b[33m=\u001b[39m afterProducts\u001b[33m.\u001b[39mfind((p) \u001b[33m=>\u001b[39m p\u001b[33m.\u001b[39mname \u001b[33m===\u001b[39m tc\u001b[33m.\u001b[39mforbiddenProductName)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 9,
+                            "line": 365
+                          },
+                          "message": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m10\u001b[39m\n\n  363 |         afterProducts.length,\n  364 |         'SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ'\n> 365 |       ).toBe(beforeProducts.length);\n      |         ^\n  366 |\n  367 |       if (tc.forbiddenProductName) {\n  368 |         const persisted = afterProducts.find((p) => p.name === tc.forbiddenProductName);\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:365:9"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:27:29.897Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-e928e-ằng-0-và-không-lưu-vào-CSDL-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-e928e-ằng-0-và-không-lưu-vào-CSDL-firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-e928e-ằng-0-và-không-lưu-vào-CSDL-firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 9,
+                        "line": 365
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-993d3aed142d99758803",
+              "file": "fr16.spec.js",
+              "line": 327,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-07: Từ chối nhập sản phẩm có giá âm và không lưu vào CSDL",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7441,
+                      "error": {
+                        "message": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m10\u001b[39m\nReceived: \u001b[31m11\u001b[39m",
+                        "stack": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m10\u001b[39m\nReceived: \u001b[31m11\u001b[39m\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:365:9",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 9,
+                          "line": 365
+                        },
+                        "snippet": " \u001b[90m 363 |\u001b[39m         afterProducts\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m\n \u001b[90m 364 |\u001b[39m         \u001b[32m'SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 365 |\u001b[39m       )\u001b[33m.\u001b[39mtoBe(beforeProducts\u001b[33m.\u001b[39mlength)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 366 |\u001b[39m\n \u001b[90m 367 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mforbiddenProductName) {\n \u001b[90m 368 |\u001b[39m         \u001b[36mconst\u001b[39m persisted \u001b[33m=\u001b[39m afterProducts\u001b[33m.\u001b[39mfind((p) \u001b[33m=>\u001b[39m p\u001b[33m.\u001b[39mname \u001b[33m===\u001b[39m tc\u001b[33m.\u001b[39mforbiddenProductName)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 9,
+                            "line": 365
+                          },
+                          "message": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m10\u001b[39m\nReceived: \u001b[31m11\u001b[39m\n\n  363 |         afterProducts.length,\n  364 |         'SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ'\n> 365 |       ).toBe(beforeProducts.length);\n      |         ^\n  366 |\n  367 |       if (tc.forbiddenProductName) {\n  368 |         const persisted = afterProducts.find((p) => p.name === tc.forbiddenProductName);\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:365:9"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:27:40.020Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-ce574-iá-âm-và-không-lưu-vào-CSDL-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-ce574-iá-âm-và-không-lưu-vào-CSDL-firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-ce574-iá-âm-và-không-lưu-vào-CSDL-firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 9,
+                        "line": 365
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-efd7a30cc8d38131fee1",
+              "file": "fr16.spec.js",
+              "line": 327,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-08: Từ chối nhập sản phẩm có giá không phải số và không lưu vào CSDL",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7662,
+                      "error": {
+                        "message": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m11\u001b[39m\nReceived: \u001b[31m12\u001b[39m",
+                        "stack": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m11\u001b[39m\nReceived: \u001b[31m12\u001b[39m\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:365:9",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 9,
+                          "line": 365
+                        },
+                        "snippet": " \u001b[90m 363 |\u001b[39m         afterProducts\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m\n \u001b[90m 364 |\u001b[39m         \u001b[32m'SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 365 |\u001b[39m       )\u001b[33m.\u001b[39mtoBe(beforeProducts\u001b[33m.\u001b[39mlength)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 366 |\u001b[39m\n \u001b[90m 367 |\u001b[39m       \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mforbiddenProductName) {\n \u001b[90m 368 |\u001b[39m         \u001b[36mconst\u001b[39m persisted \u001b[33m=\u001b[39m afterProducts\u001b[33m.\u001b[39mfind((p) \u001b[33m=>\u001b[39m p\u001b[33m.\u001b[39mname \u001b[33m===\u001b[39m tc\u001b[33m.\u001b[39mforbiddenProductName)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 9,
+                            "line": 365
+                          },
+                          "message": "Error: SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m11\u001b[39m\nReceived: \u001b[31m12\u001b[39m\n\n  363 |         afterProducts.length,\n  364 |         'SRS FR-16 yêu cầu không thêm sản phẩm nào vào CSDL khi dòng dữ liệu không hợp lệ'\n> 365 |       ).toBe(beforeProducts.length);\n      |         ^\n  366 |\n  367 |       if (tc.forbiddenProductName) {\n  368 |         const persisted = afterProducts.find((p) => p.name === tc.forbiddenProductName);\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:365:9"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:27:49.982Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-0f900-ải-số-và-không-lưu-vào-CSDL-firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-0f900-ải-số-và-không-lưu-vào-CSDL-firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-0f900-ải-số-và-không-lưu-vào-CSDL-firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 9,
+                        "line": 365
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-cfb1b583dd2995d69840",
+              "file": "fr16.spec.js",
+              "line": 327,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-11: Từ chối nhập sản phẩm có tên trống và hiển thị báo cáo lỗi rõ ràng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7901,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:28:00.499Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-14521ec61a4700ee0b7e",
+              "file": "fr16.spec.js",
+              "line": 327,
+              "column": 5
+            },
+            {
+              "title": "TC-FR16-05: Lô CSV gồm dòng hợp lệ rồi đến dòng lỗi phải báo lỗi và rollback toàn bộ (không lưu dòng hợp lệ)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5426,
+                      "error": {
+                        "message": "Error: SRS FR-16 (All-or-Nothing): khi có dòng lỗi, số sản phẩm được thêm phải là 0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+                        "stack": "Error: SRS FR-16 (All-or-Nothing): khi có dòng lỗi, số sản phẩm được thêm phải là 0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:442:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 7,
+                          "line": 442
+                        },
+                        "snippet": " \u001b[90m 440 |\u001b[39m       body\u001b[33m.\u001b[39minserted \u001b[33m||\u001b[39m \u001b[35m0\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 441 |\u001b[39m       \u001b[32m'SRS FR-16 (All-or-Nothing): khi có dòng lỗi, số sản phẩm được thêm phải là 0'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 442 |\u001b[39m     )\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 443 |\u001b[39m     expect(\n \u001b[90m 444 |\u001b[39m       afterProducts\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m\n \u001b[90m 445 |\u001b[39m       \u001b[32m'SRS FR-16 (All-or-Nothing): tổng số sản phẩm trong CSDL phải giữ nguyên sau rollback'\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 7,
+                            "line": 442
+                          },
+                          "message": "Error: SRS FR-16 (All-or-Nothing): khi có dòng lỗi, số sản phẩm được thêm phải là 0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n  440 |       body.inserted || 0,\n  441 |       'SRS FR-16 (All-or-Nothing): khi có dòng lỗi, số sản phẩm được thêm phải là 0'\n> 442 |     ).toBe(0);\n      |       ^\n  443 |     expect(\n  444 |       afterProducts.length,\n  445 |       'SRS FR-16 (All-or-Nothing): tổng số sản phẩm trong CSDL phải giữ nguyên sau rollback'\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:442:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:28:09.286Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-6d3a5-n-bộ-không-lưu-dòng-hợp-lệ--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-6d3a5-n-bộ-không-lưu-dòng-hợp-lệ--firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-6d3a5-n-bộ-không-lưu-dòng-hợp-lệ--firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 7,
+                        "line": 442
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-d7f682335e1149f5e43b",
+              "file": "fr16.spec.js",
+              "line": 391,
+              "column": 3
+            },
+            {
+              "title": "TC-FR16-10: Upload file CSV chỉ có dòng header giữ nút Import ở trạng thái vô hiệu hóa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6752,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:28:16.377Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-b1d206910169ceae46af",
+              "file": "fr16.spec.js",
+              "line": 460,
+              "column": 3
+            },
+            {
+              "title": "TC-FR16-12: Ngăn chặn tài khoản User thường gọi API POST /api/admin/import-products (HTTP 403)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 96,
+                      "error": {
+                        "message": "Error: SRS FR-12 & SEC-03 yêu cầu từ chối tài khoản role=user với HTTP 403 Forbidden\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: SRS FR-12 & SEC-03 yêu cầu từ chối tài khoản role=user với HTTP 403 Forbidden\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:500:7",
+                        "location": {
+                          "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                          "column": 7,
+                          "line": 500
+                        },
+                        "snippet": " \u001b[90m 498 |\u001b[39m       importRes\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m\n \u001b[90m 499 |\u001b[39m       \u001b[32m'SRS FR-12 & SEC-03 yêu cầu từ chối tài khoản role=user với HTTP 403 Forbidden'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 500 |\u001b[39m     )\u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedStatus)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 501 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 502 |\u001b[39m\n \u001b[90m 503 |\u001b[39m   test(\u001b[32m`${fr16Data.rbacSecurityCases.unauthenticatedUnauthorized.id}: ${fr16Data.rbacSecurityCases.unauthenticatedUnauthorized.title}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                            "column": 7,
+                            "line": 500
+                          },
+                          "message": "Error: SRS FR-12 & SEC-03 yêu cầu từ chối tài khoản role=user với HTTP 403 Forbidden\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  498 |       importRes.status(),\n  499 |       'SRS FR-12 & SEC-03 yêu cầu từ chối tài khoản role=user với HTTP 403 Forbidden'\n> 500 |     ).toBe(tc.expectedStatus);\n      |       ^\n  501 |   });\n  502 |\n  503 |   test(`${fr16Data.rbacSecurityCases.unauthenticatedUnauthorized.id}: ${fr16Data.rbacSecurityCases.unauthenticatedUnauthorized.title}`, async ({\n    at D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js:500:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:28:24.033Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-8d64d-n-import-products-HTTP-403--firefox\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr16-firefox\\fr16-FR-16-Import-Sản-phẩm-8d64d-n-import-products-HTTP-403--firefox\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\project\\Testing\\HW4\\hw4\\tests\\fr16.spec.js",
+                        "column": 7,
+                        "line": 500
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-89b37f3a73668f32839d",
+              "file": "fr16.spec.js",
+              "line": 482,
+              "column": 3
+            },
+            {
+              "title": "TC-FR16-13: Ngăn chặn request không kèm JWT Token gọi API POST /api/admin/import-products (HTTP 401)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 50,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T17:28:25.673Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3b9c76f4b640817adea0-929b3048bcd750f3a7e9",
+              "file": "fr16.spec.js",
+              "line": 503,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T17:26:00.473Z",
+    "duration": 145303.362,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 9,
+    "flaky": 0
+  },
+  "runAttribution": {
+    "runBy": "Run by: 23120045",
+    "studentId": "23120045",
+    "timestamp": "2026-12-13T17:25:59.146Z",
+    "feature": "fr16",
+    "featureCode": "FR-16",
+    "browser": "firefox"
+  }
+}

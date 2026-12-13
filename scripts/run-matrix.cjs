@@ -349,6 +349,17 @@ function stampHtmlAndJsonReports(reportDir, meta) {
       html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(titleText)}</title>`);
     }
 
+    html = html.replace(
+      /<meta\s+name=['"]color-scheme['"]\s+content=['"][^'"]*['"]\s*\/?>/i,
+      `<meta name='color-scheme' content='light only'>`
+    );
+
+    const themeMarker = 'id="hw04-report-theme"';
+    if (!html.includes(themeMarker)) {
+      const lightStyle = `<style ${themeMarker}>:root,html,body{color-scheme:light only !important;background:#ffffff !important;color:#1f2328 !important;}.test-file-test{background:#ffffff !important;color:#1f2328 !important;}.test-file-test:hover{background:#f6f8fa !important;}.test-file-title,.test-file-test-title,.chip-header,.chip-body,.header-view-status-container{color:#1f2328 !important;}</style>`;
+      html = html.replace(/<\/head>/i, `${lightStyle}</head>`);
+    }
+
     const bannerMarker = 'id="hw04-run-attribution"';
     if (!html.includes(bannerMarker)) {
       const banner = `<div ${bannerMarker} style="background:#0f172a;color:#f8fafc;padding:8px 16px;font-family:system-ui,-apple-system,sans-serif;font-size:13px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;border-bottom:2px solid #38bdf8;"><strong>Run by: ${escapeHtml(meta.studentId)}</strong><span>Feature: ${escapeHtml(meta.featureCode)}</span><span>Browser: ${escapeHtml(meta.browser)}</span><span>Timestamp: ${escapeHtml(meta.timestamp)}</span></div>`;

@@ -1,0 +1,695 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\project\\Testing\\HW4\\hw4\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/fr11.spec.js",
+      "--project=webkit"
+    ],
+    "configFile": "D:\\project\\Testing\\HW4\\hw4\\playwright.config.js",
+    "rootDir": "D:/project/Testing/HW4/hw4/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "runBy": "Run by: 23120045",
+      "studentId": "23120045",
+      "timestamp": "2026-12-13T17:35:29.781Z",
+      "feature": "fr11",
+      "browser": "webkit",
+      "webBaseUrl": "http://localhost:5173",
+      "adminBaseUrl": "http://localhost:5174",
+      "apiBaseUrl": "http://localhost:3000",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr11-webkit",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:35:29.781Z",
+          "feature": "fr11",
+          "browser": "webkit",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr11-webkit",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:35:29.781Z",
+          "feature": "fr11",
+          "browser": "webkit",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr11-webkit",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:35:29.781Z",
+          "feature": "fr11",
+          "browser": "webkit",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr11-webkit",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:35:29.781Z",
+          "feature": "fr11",
+          "browser": "webkit",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "snapshotDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "headless": true,
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "actionTimeout": 10000,
+          "navigationTimeout": 15000,
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit",
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr11-webkit",
+          "open": "never",
+          "title": "Run by: 23120045 | FR11 (webkit) | 2026-12-13T17:35:29.781Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr11-webkit\\results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr11.spec.js",
+      "file": "fr11.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-FR11-01: Khách chưa đăng nhập truy cập trang Hồ sơ không xem được lịch sử đơn hàng",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 804,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:31.642Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-87eeda24b4c8e218a3a1",
+          "file": "fr11.spec.js",
+          "line": 84,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-02: Người mua đã đăng nhập nhưng chưa có đơn hàng hiển thị trạng thái trống trên Hồ sơ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1310,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:32.543Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-afbe30d64b68950674d9",
+          "file": "fr11.spec.js",
+          "line": 91,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-04: Hồ sơ Alpha chỉ hiển thị các đơn của Alpha",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3866,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:33.858Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-612f6579c82ceee3a94c",
+          "file": "fr11.spec.js",
+          "line": 100,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-04B: Hồ sơ Beta chỉ hiển thị các đơn của Beta",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3650,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:37.732Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-d13c439faf06ffdfbd93",
+          "file": "fr11.spec.js",
+          "line": 100,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-03: Bảng Hồ sơ hiển thị đủ tiêu đề cột và mã đơn chính xác",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3606,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:41.388Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-22387b8eadb4a38f39c9",
+          "file": "fr11.spec.js",
+          "line": 118,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-03C: Ngày đặt khớp ngày của đơn trong dữ liệu người mua",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3249,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:45.000Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-c1d56da4c9dcde13e4cf",
+          "file": "fr11.spec.js",
+          "line": 127,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-03D: Tổng tiền đúng giá trị, có phân cách hàng nghìn và ký hiệu ₫",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3371,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:48.255Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-bdd202c1292c0a131c49",
+          "file": "fr11.spec.js",
+          "line": 140,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-05A: Hiển thị đúng nhãn tiếng Việt của trạng thái pending",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3347,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:51.634Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-dfc98d1c224c9a3077b6",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-05B: Hiển thị đúng nhãn tiếng Việt của trạng thái confirmed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3116,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:54.986Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-63e33dbc2e72b9bb69be",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06A: Hiển thị đúng nhãn tiếng Việt của trạng thái shipping",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3285,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:35:58.107Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-ad9510574b76e367d1aa",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06C: Hiển thị đúng nhãn tiếng Việt của trạng thái delivered",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3190,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:36:01.399Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-26c815b60763fce0a465",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06D: Hiển thị đúng nhãn tiếng Việt của trạng thái canceled",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3494,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:36:04.595Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-63c37b4dac484a4f9460",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06B: Năm trạng thái có cách hiển thị badge phân biệt bằng màu sắc",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4310,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:36:08.095Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-a6ecae3bd789e4ed3008",
+          "file": "fr11.spec.js",
+          "line": 155,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-03B: Giữ nguyên phiên đăng nhập và dữ liệu lịch sử đơn hàng sau khi tải lại trang Hồ sơ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3949,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:36:12.414Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-8ea224c88eb876dd4376",
+          "file": "fr11.spec.js",
+          "line": 171,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T17:35:31.051Z",
+    "duration": 45414.62,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "runAttribution": {
+    "runBy": "Run by: 23120045",
+    "studentId": "23120045",
+    "timestamp": "2026-12-13T17:35:29.781Z",
+    "feature": "fr11",
+    "featureCode": "FR-11",
+    "browser": "webkit"
+  }
+}

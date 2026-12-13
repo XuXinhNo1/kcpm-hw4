@@ -1,0 +1,695 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\project\\Testing\\HW4\\hw4\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/fr11.spec.js",
+      "--project=chromium"
+    ],
+    "configFile": "D:\\project\\Testing\\HW4\\hw4\\playwright.config.js",
+    "rootDir": "D:/project/Testing/HW4/hw4/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "runBy": "Run by: 23120045",
+      "studentId": "23120045",
+      "timestamp": "2026-12-13T17:23:03.143Z",
+      "feature": "fr11",
+      "browser": "chromium",
+      "webBaseUrl": "http://localhost:5173",
+      "adminBaseUrl": "http://localhost:5174",
+      "apiBaseUrl": "http://localhost:3000",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr11-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:23:03.143Z",
+          "feature": "fr11",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr11-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:23:03.143Z",
+          "feature": "fr11",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/project/Testing/HW4/hw4/test-results/fr11-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:23:03.143Z",
+          "feature": "fr11",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/project/Testing/HW4/hw4/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\project\\Testing\\HW4\\hw4\\test-results\\fr11-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "runBy": "Run by: 23120045",
+          "studentId": "23120045",
+          "timestamp": "2026-12-13T17:23:03.143Z",
+          "feature": "fr11",
+          "browser": "chromium",
+          "webBaseUrl": "http://localhost:5173",
+          "adminBaseUrl": "http://localhost:5174",
+          "apiBaseUrl": "http://localhost:3000",
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "snapshotDir": "D:\\project\\Testing\\HW4\\hw4\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "headless": true,
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "actionTimeout": 10000,
+          "navigationTimeout": 15000,
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr11-chromium",
+          "open": "never",
+          "title": "Run by: 23120045 | FR11 (chromium) | 2026-12-13T17:23:03.143Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\project\\Testing\\HW4\\hw4\\reports\\fr11-chromium\\results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr11.spec.js",
+      "file": "fr11.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-FR11-01: Khách chưa đăng nhập truy cập trang Hồ sơ không xem được lịch sử đơn hàng",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 467,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:05.044Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-65ab83db6ec42f7d1346",
+          "file": "fr11.spec.js",
+          "line": 84,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-02: Người mua đã đăng nhập nhưng chưa có đơn hàng hiển thị trạng thái trống trên Hồ sơ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 542,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:05.718Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-6d62379233fe9a867f87",
+          "file": "fr11.spec.js",
+          "line": 91,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-04: Hồ sơ Alpha chỉ hiển thị các đơn của Alpha",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 615,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:06.265Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-85e3bc294b0203404e0b",
+          "file": "fr11.spec.js",
+          "line": 100,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-04B: Hồ sơ Beta chỉ hiển thị các đơn của Beta",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 579,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:06.885Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-55cf583c5d3232bd85be",
+          "file": "fr11.spec.js",
+          "line": 100,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-03: Bảng Hồ sơ hiển thị đủ tiêu đề cột và mã đơn chính xác",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 638,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:07.470Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-859f4e2ffc454f4db6c3",
+          "file": "fr11.spec.js",
+          "line": 118,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-03C: Ngày đặt khớp ngày của đơn trong dữ liệu người mua",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 569,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:08.114Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-b9083de9a68e7b51d0dc",
+          "file": "fr11.spec.js",
+          "line": 127,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-03D: Tổng tiền đúng giá trị, có phân cách hàng nghìn và ký hiệu ₫",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 586,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:08.689Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-cd86f06887f80200e36f",
+          "file": "fr11.spec.js",
+          "line": 140,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-05A: Hiển thị đúng nhãn tiếng Việt của trạng thái pending",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 614,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:09.281Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-590e552bfa55b9462411",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-05B: Hiển thị đúng nhãn tiếng Việt của trạng thái confirmed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 626,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:09.903Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-acd3008fe64520d05162",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06A: Hiển thị đúng nhãn tiếng Việt của trạng thái shipping",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 682,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:10.537Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-19099a974cd50173f8f7",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06C: Hiển thị đúng nhãn tiếng Việt của trạng thái delivered",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 616,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:11.226Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-4b97468236e97c5d838e",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06D: Hiển thị đúng nhãn tiếng Việt của trạng thái canceled",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 613,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:11.848Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-f322264525801aef3648",
+          "file": "fr11.spec.js",
+          "line": 148,
+          "column": 3
+        },
+        {
+          "title": "TC-FR11-06B: Năm trạng thái có cách hiển thị badge phân biệt bằng màu sắc",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 964,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:12.467Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-6c752da958e7324a16da",
+          "file": "fr11.spec.js",
+          "line": 155,
+          "column": 1
+        },
+        {
+          "title": "TC-FR11-03B: Giữ nguyên phiên đăng nhập và dữ liệu lịch sử đơn hàng sau khi tải lại trang Hồ sơ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 847,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T17:23:13.437Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "81a17dea902a91ad42f0-201dd536479c5b9e286b",
+          "file": "fr11.spec.js",
+          "line": 171,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T17:23:04.415Z",
+    "duration": 10078.669,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "runAttribution": {
+    "runBy": "Run by: 23120045",
+    "studentId": "23120045",
+    "timestamp": "2026-12-13T17:23:03.143Z",
+    "feature": "fr11",
+    "featureCode": "FR-11",
+    "browser": "chromium"
+  }
+}
