@@ -1,0 +1,229 @@
+{
+  "feature": "FR-16",
+  "adminCredentials": {
+    "email": "admin@eshop.com",
+    "password": "Admin123!"
+  },
+  "expectedHeaders": [
+    "name",
+    "price",
+    "description",
+    "imageUrl",
+    "category_id"
+  ],
+  "templateDownloadCase": {
+    "id": "TC-FR16-14",
+    "title": "Liên kết tải file CSV mẫu hiển thị đúng tên file và cấu trúc 5 cột chuẩn",
+    "linkNamePattern": "Tải file mẫu",
+    "expectedDownloadFilename": "template_import.csv",
+    "expectedHeaderLine": "name,price,description,imageUrl,category_id",
+    "expectedMinimumLines": 2
+  },
+  "previewColumnsCase": {
+    "id": "TC-FR16-01A",
+    "title": "Xem trước dữ liệu CSV hiển thị đúng 5 cột và giá trị từng dòng trước khi nhập",
+    "fileName": "preview_products.csv",
+    "rows": [
+      {
+        "name": "Màn hình LG UltraGear 27",
+        "price": 7500000,
+        "description": "Màn hình 144Hz IPS sắc nét",
+        "imageUrl": "https://placehold.co/300x300/png?text=LG+27",
+        "category_id": 2
+      },
+      {
+        "name": "Cáp sạc USB-C Anker 100W",
+        "price": 350000,
+        "description": "Sạc nhanh bọc dù chống đứt",
+        "imageUrl": "https://placehold.co/300x300/png?text=Anker+100W",
+        "category_id": 3
+      }
+    ]
+  },
+  "singleRowImportCase": {
+    "id": "TC-FR16-01B",
+    "title": "Nhập thành công 1 dòng sản phẩm hợp lệ từ CSV và xác minh dữ liệu đọc lại",
+    "fileName": "single_valid_product.csv",
+    "expectedInserted": 1,
+    "rows": [
+      {
+        "name": "Sạc dự phòng Anker 20000mAh",
+        "price": 1250000,
+        "description": "Hỗ trợ sạc nhanh PD 65W",
+        "imageUrl": "https://placehold.co/300x300/png?text=Anker+20K",
+        "category_id": 3
+      }
+    ]
+  },
+  "multiRowImportCase": {
+    "id": "TC-FR16-01",
+    "title": "Nhập thành công nhiều dòng sản phẩm hợp lệ từ CSV (gồm tiếng Việt UTF-8) và xác minh dữ liệu đọc lại",
+    "fileName": "multi_valid_products.csv",
+    "expectedInserted": 2,
+    "rows": [
+      {
+        "name": "Chuột không dây Logitech MX Master 3S",
+        "price": 2490000,
+        "description": "Thiết kế công thái học yên tĩnh",
+        "imageUrl": "https://placehold.co/300x300/png?text=MX+Master",
+        "category_id": 3
+      },
+      {
+        "name": "Tai nghe chụp tai Sony WH-1000XM5",
+        "price": 8490000,
+        "description": "Chống ồn chủ động cao cấp",
+        "imageUrl": "https://placehold.co/300x300/png?text=Sony+XM5",
+        "category_id": 3
+      }
+    ]
+  },
+  "rfc4180PreviewCases": [
+    {
+      "id": "TC-FR16-04",
+      "title": "Xem trước CSV có tên sản phẩm chứa dấu phẩy bọc trong dấu nháy kép giữ nguyên đúng 5 cột (RFC 4180)",
+      "fileName": "rfc4180_name_comma.csv",
+      "csvLines": [
+        "name,price,description,imageUrl,category_id",
+        "\"Bàn phím cơ, RGB Silent Switch\",1200000,Switch êm đèn nền RGB,https://placehold.co/300,3"
+      ],
+      "expectedPreviewRows": [
+        {
+          "name": "Bàn phím cơ, RGB Silent Switch",
+          "price": "1200000",
+          "description": "Switch êm đèn nền RGB",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": "3"
+        }
+      ]
+    },
+    {
+      "id": "TC-FR16-04B",
+      "title": "Xem trước CSV có mô tả chứa dấu phẩy và dấu nháy kép thoát theo RFC 4180 giữ nguyên đúng 5 cột",
+      "fileName": "rfc4180_desc_quotes.csv",
+      "csvLines": [
+        "name,price,description,imageUrl,category_id",
+        "Tai nghe Studio Pro,3200000,\"Âm thanh \"\"Hi-Res\"\", chống ồn chủ động\",https://placehold.co/300,3"
+      ],
+      "expectedPreviewRows": [
+        {
+          "name": "Tai nghe Studio Pro",
+          "price": "3200000",
+          "description": "Âm thanh \"Hi-Res\", chống ồn chủ động",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": "3"
+        }
+      ]
+    }
+  ],
+  "invalidExtensionCase": {
+    "id": "TC-FR16-09",
+    "title": "Từ chối tệp không phải phần mở rộng .csv và ràng buộc thuộc tính accept trên input file",
+    "fileName": "invalid_format.txt",
+    "mimeType": "text/plain",
+    "contentLines": [
+      "name,price,description,imageUrl,category_id",
+      "Sản phẩm từ file TXT,500000,Không phải CSV,https://placehold.co/300,1"
+    ],
+    "expectedAcceptPattern": "\\.csv",
+    "expectedErrorPattern": "\\.csv|định dạng|không hợp lệ"
+  },
+  "invalidHeaderCase": {
+    "id": "TC-FR16-10B",
+    "title": "Từ chối file CSV có dòng header sai chuẩn name,price,description,imageUrl,category_id",
+    "fileName": "invalid_header.csv",
+    "csvLines": [
+      "title,cost,desc,img,cat",
+      "Sản phẩm sai header,500000,Mô tả sai cột,https://placehold.co/300,1"
+    ],
+    "expectedErrorPattern": "header|cột|định dạng|không hợp lệ"
+  },
+  "invalidRowImportCases": [
+    {
+      "id": "TC-FR16-06",
+      "title": "Từ chối nhập sản phẩm có giá bằng 0 và không lưu vào CSDL",
+      "fileName": "invalid_price_zero.csv",
+      "rows": [
+        {
+          "name": "Sản phẩm giá bằng 0",
+          "price": 0,
+          "description": "Giá biên không hợp lệ",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": 1
+        }
+      ],
+      "forbiddenProductName": "Sản phẩm giá bằng 0",
+      "expectedErrorPattern": "giá|dương|không hợp lệ|lỗi"
+    },
+    {
+      "id": "TC-FR16-07",
+      "title": "Từ chối nhập sản phẩm có giá âm và không lưu vào CSDL",
+      "fileName": "invalid_price_negative.csv",
+      "rows": [
+        {
+          "name": "Sản phẩm giá âm",
+          "price": -250000,
+          "description": "Giá âm không hợp lệ",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": 1
+        }
+      ],
+      "forbiddenProductName": "Sản phẩm giá âm",
+      "expectedErrorPattern": "giá|âm|dương|không hợp lệ|lỗi"
+    },
+    {
+      "id": "TC-FR16-08",
+      "title": "Từ chối nhập sản phẩm có giá không phải số và không lưu vào CSDL",
+      "fileName": "invalid_price_text.csv",
+      "rows": [
+        {
+          "name": "Sản phẩm giá chữ",
+          "price": "mot_tram_nghin",
+          "description": "Giá không phải số",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": 1
+        }
+      ],
+      "forbiddenProductName": "Sản phẩm giá chữ",
+      "expectedErrorPattern": "giá|số|không hợp lệ|lỗi"
+    },
+    {
+      "id": "TC-FR16-11",
+      "title": "Từ chối nhập sản phẩm có tên trống và hiển thị báo cáo lỗi rõ ràng",
+      "fileName": "invalid_empty_name.csv",
+      "rows": [
+        {
+          "name": "",
+          "price": 450000,
+          "description": "Dòng bị trống tên sản phẩm",
+          "imageUrl": "https://placehold.co/300",
+          "category_id": 1
+        }
+      ],
+      "forbiddenProductName": "",
+      "expectedErrorPattern": "Thiếu tên sản phẩm|Hàng 2"
+    }
+  ],
+  "atomicRollbackCase": {
+    "id": "TC-FR16-05",
+    "title": "Lô CSV gồm dòng hợp lệ rồi đến dòng lỗi phải báo lỗi và rollback toàn bộ (không lưu dòng hợp lệ)",
+    "fileName": "mixed_valid_then_invalid.csv",
+    "validRowProductName": "Sản phẩm hợp lệ phải được rollback",
+    "expectedErrorPattern": "Thiếu tên sản phẩm|Hàng 3",
+    "rows": [
+      {
+        "name": "Sản phẩm hợp lệ phải được rollback",
+        "price": 500000,
+        "description": "Dòng 1 hợp lệ nhưng phải bị rollback khi dòng 2 lỗi",
+        "imageUrl": "https://placehold.co/300",
+        "category_id": 1
+      },
+      {
+        "name": "",
+        "price": 300000,
+        "description": "Dòng 2 thiếu tên gây lỗi toàn lô",
+        "imageUrl": "https://placehold.co/300",
+        "category_id": 1
+      }
+    ]
+  }
+}
