@@ -1,9 +1,17 @@
-// @ts-check
+const { randomUUID } = require('node:crypto');
 const { test, expect } = require('@playwright/test');
 const fr16Data = require('../data/fr16.json');
 
 const API_BASE_URL = process.env.API_BASE_URL || 'http://localhost:3000';
 const ADMIN_BASE_URL = process.env.ADMIN_BASE_URL || 'http://localhost:5174';
+
+function withUniqueProductNames(rows) {
+  const tag = randomUUID().slice(0, 8);
+  return rows.map((row) => ({
+    ...row,
+    name: row.name ? `${row.name} [${tag}]` : row.name,
+  }));
+}
 
 function buildCsvBuffer(headers, rows) {
   const lines = [
@@ -148,6 +156,7 @@ test.describe('FR-16: Import Sản phẩm từ CSV (Web Admin)', () => {
   ]) {
     test(`${tc.id}: ${tc.title}`, async ({ page, request }) => {
       await openAdminProductsTab(page, request);
+      const uniqueRows = withUniqueProductNames(tc.rows);
 
       const beforeRes = await request.get(`${API_BASE_URL}/api/products`);
       expect(beforeRes.ok()).toBe(true);
@@ -159,11 +168,11 @@ test.describe('FR-16: Import Sản phẩm từ CSV (Web Admin)', () => {
       await fileInput.setInputFiles({
         name: tc.fileName,
         mimeType: 'text/csv',
-        buffer: buildCsvBuffer(fr16Data.expectedHeaders, tc.rows),
+        buffer: buildCsvBuffer(fr16Data.expectedHeaders, uniqueRows),
       });
 
       const importButton = importSection.getByRole('button', {
-        name: `Import ${tc.rows.length} sản phẩm`,
+        name: `Import ${uniqueRows.length} sản phẩm`,
         exact: true,
       });
       await expect(importButton).toBeEnabled();
@@ -191,7 +200,7 @@ test.describe('FR-16: Import Sản phẩm từ CSV (Web Admin)', () => {
       expect(importBody.errors).toEqual([]);
 
       await expect(importSection).toContainText(
-        `Import hoàn tất: ${tc.expectedInserted}/${tc.rows.length} sản phẩm được thêm`
+        `Import hoàn tất: ${tc.expectedInserted}/${uniqueRows.length} sản phẩm được thêm`
       );
 
       // Xác minh dữ liệu đọc lại từ Backend API sau khi nhập
@@ -201,7 +210,7 @@ test.describe('FR-16: Import Sản phẩm từ CSV (Web Admin)', () => {
       expect(afterProducts.length).toBe(beforeProducts.length + tc.expectedInserted);
 
       const productsTable = getProductsTable(page);
-      for (const expectedRow of tc.rows) {
+      for (const expectedRow of uniqueRows) {
         const stored = afterProducts.find((p) => p.name === expectedRow.name);
         expect(stored, `Phải đọc lại được sản phẩm "${expectedRow.name}" từ CSDL`).toBeTruthy();
         expect(Number(stored.price)).toBe(expectedRow.price);
