@@ -1,4 +1,3 @@
-// @ts-check
 const { randomUUID } = require('node:crypto');
 const { test, expect } = require('@playwright/test');
 const fr11Data = require('../data/fr11.json');
@@ -176,7 +175,14 @@ test(`${fr11Data.reloadPersistenceCase.id}: ${fr11Data.reloadPersistenceCase.tit
   const rows = historyTable(page).getByRole('cell', { name: /^#\d+$/ });
   await expect(rows).toHaveCount(orders.length);
 
-  await page.reload({ waitUntil: 'domcontentloaded' });
+  const [reloadResponse] = await Promise.all([
+    page.waitForResponse(
+      (res) =>
+        new URL(res.url()).pathname === ordersPath && res.request().method() === 'GET'
+    ),
+    page.reload({ waitUntil: 'domcontentloaded' }),
+  ]);
+  expect(reloadResponse.ok(), 'Tải lại lịch sử trong cùng phiên phải trả HTTP 200').toBe(true);
   await expect(rows).toHaveCount(orders.length);
   for (const order of orders) {
     const row = orderRow(page, order.orderId);
