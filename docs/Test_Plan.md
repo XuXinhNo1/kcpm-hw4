@@ -101,6 +101,21 @@ Tổng cộng: **42 ca kiểm thử** (14 ca cho mỗi FR — vượt mức tố
 | **TC-FR11-13** | Security / Auth | API lịch sử đơn hàng từ chối truy cập khi thiếu hoặc sai JWT Token (SEC-02). | Gọi `GET /api/orders/my-orders` không có header `Authorization` và với token sai (`Bearer invalid.token`). | Trả về **HTTP 401 Unauthorized** (khi thiếu token) và **HTTP 403 Forbidden** (khi token không hợp lệ). |
 | **TC-FR11-14** | UI / Standards | Tuân thủ tiêu chuẩn giao diện trên trang Hồ sơ & Lịch sử đơn hàng (FR-21, FR-23). | Đăng nhập `test@eshop.com`, truy cập `/profile` khi có ít nhất 1 đơn `pending`. | Trang có đúng **1 thẻ `<h1>`** duy nhất (FR-21); nút **"Hủy đơn"** dùng tông màu đỏ cảnh báo (FR-21); nút đăng xuất trên thanh điều hướng có nhãn **"Đăng xuất"** (FR-23). |
 
+#### Đối chiếu ca Playwright của FR-11
+
+Bộ tự động gồm 14 ca trên giao diện Hồ sơ. Mỗi ID dưới đây tương ứng một kết quả riêng trong Playwright trên mỗi trình duyệt.
+
+| ID tự động | Số ca | Kỳ vọng độc lập |
+| --- | ---: | --- |
+| `TC-FR11-01`, `TC-FR11-02` | 2 | Khách được yêu cầu đăng nhập. Người mua đã đăng nhập và chưa có đơn thấy trạng thái trống. |
+| `TC-FR11-03`, `TC-FR11-03C`, `TC-FR11-03D` | 3 | Đủ cột và đúng mã đơn. Ngày đặt khớp dữ liệu đơn. Tiền đúng giá trị, có phân cách và ký hiệu ₫. |
+| `TC-FR11-04`, `TC-FR11-04B` | 2 | Hồ sơ Alpha chỉ hiện đơn Alpha. Hồ sơ Beta chỉ hiện đơn Beta. |
+| `TC-FR11-05A`, `TC-FR11-05B`, `TC-FR11-06A`, `TC-FR11-06C`, `TC-FR11-06D` | 5 | Kiểm tra riêng nhãn tiếng Việt của `pending`, `confirmed`, `shipping`, `delivered`, `canceled`. |
+| `TC-FR11-06B` | 1 | Năm trạng thái có phối màu badge khác nhau khi cùng hiển thị. |
+| `TC-FR11-03B` | 1 | Lịch sử và trạng thái từng đơn vẫn hiển thị đúng sau khi tải lại trang trong cùng phiên. |
+
+Các ca hủy đơn, gọi API trực tiếp và chuẩn chung của toàn trang trong bảng thiết kế được giữ làm tham chiếu và nằm ngoài 14 ca tự động FR-11 nêu trên.
+
 ---
 
 ### 4.3. FR-16 — Import Sản phẩm từ CSV (Web Admin)

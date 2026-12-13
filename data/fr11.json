@@ -1,0 +1,275 @@
+{
+  "feature": "FR-11",
+  "guestCase": {
+    "id": "TC-FR11-01",
+    "title": "Khách chưa đăng nhập truy cập trang Hồ sơ không xem được lịch sử đơn hàng",
+    "profilePath": "/profile",
+    "expectedPromptText": "Vui lòng đăng nhập",
+    "forbiddenHeading": "Lịch sử đơn hàng"
+  },
+  "emptyHistoryCase": {
+    "id": "TC-FR11-02",
+    "title": "Người mua đã đăng nhập nhưng chưa có đơn hàng hiển thị trạng thái trống trên Hồ sơ",
+    "buyer": {
+      "name": "Người Mua Trống",
+      "email": "empty.buyer@eshop.com",
+      "password": "EmptyBuyer1!"
+    },
+    "expectedSectionHeading": "Lịch sử đơn hàng",
+    "expectedEmptyMessage": "Bạn chưa có đơn hàng nào."
+  },
+  "isolatedBuyersCase": {
+    "buyerA": {
+      "name": "Người Mua Alpha",
+      "email": "buyer.alpha@eshop.com",
+      "password": "BuyerAlpha1!",
+      "orders": [
+        {
+          "total_amount": 12000000,
+          "shipping_address": "123 Nguyễn Văn Cừ, Quận 5, TP.HCM"
+        },
+        {
+          "total_amount": 30000000,
+          "shipping_address": "456 Lê Lợi, Quận 1, TP.HCM"
+        }
+      ]
+    },
+    "buyerB": {
+      "name": "Người Mua Beta",
+      "email": "buyer.beta@eshop.com",
+      "password": "BuyerBeta1!",
+      "orders": [
+        {
+          "total_amount": 45000000,
+          "shipping_address": "789 Võ Văn Ngân, Thủ Đức, TP.HCM"
+        }
+      ]
+    },
+    "cases": [
+      {
+        "id": "TC-FR11-04",
+        "title": "Hồ sơ Alpha chỉ hiển thị các đơn của Alpha",
+        "owner": "buyerA",
+        "other": "buyerB"
+      },
+      {
+        "id": "TC-FR11-04B",
+        "title": "Hồ sơ Beta chỉ hiển thị các đơn của Beta",
+        "owner": "buyerB",
+        "other": "buyerA"
+      }
+    ]
+  },
+  "adminCredentials": {
+    "email": "admin@eshop.com",
+    "password": "Admin123!"
+  },
+  "orderFieldsCase": {
+    "id": "TC-FR11-03",
+    "title": "Bảng Hồ sơ hiển thị đủ tiêu đề cột và mã đơn chính xác",
+    "buyer": {
+      "name": "Người Mua Chi Tiết",
+      "email": "buyer.details@eshop.com",
+      "password": "BuyerDetails1!"
+    },
+    "order": {
+      "total_amount": 28000000,
+      "expectedAmountPattern": "28[.,]000[.,]000\\s?₫",
+      "shipping_address": "227 Nguyễn Văn Cừ, Quận 5, TP.HCM"
+    },
+    "expectedTableHeaders": [
+      "Mã ĐH",
+      "Ngày đặt",
+      "Tổng tiền",
+      "Trạng thái"
+    ],
+    "dateCase": {
+      "id": "TC-FR11-03C",
+      "title": "Ngày đặt khớp ngày của đơn trong dữ liệu người mua"
+    },
+    "amountCase": {
+      "id": "TC-FR11-03D",
+      "title": "Tổng tiền đúng giá trị, có phân cách hàng nghìn và ký hiệu ₫"
+    }
+  },
+  "statusDisplayCases": [
+    {
+      "id": "TC-FR11-05A",
+      "title": "Hiển thị đúng nhãn tiếng Việt của trạng thái pending",
+      "buyer": {
+        "name": "Người Mua Trạng Thái 1",
+        "email": "buyer.status1@eshop.com",
+        "password": "BuyerStatus1!"
+      },
+      "order": {
+        "targetStatus": "pending",
+        "transitions": [],
+        "total_amount": 4000000,
+        "shipping_address": "10 Lý Tự Trọng, Quận 1, TP.HCM",
+        "expectedLabel": "Chờ xác nhận"
+      }
+    },
+    {
+      "id": "TC-FR11-05B",
+      "title": "Hiển thị đúng nhãn tiếng Việt của trạng thái confirmed",
+      "buyer": {
+        "name": "Người Mua Trạng Thái 1",
+        "email": "buyer.status1@eshop.com",
+        "password": "BuyerStatus1!"
+      },
+      "order": {
+        "targetStatus": "confirmed",
+        "transitions": [
+          "confirmed"
+        ],
+        "total_amount": 6000000,
+        "shipping_address": "20 Lý Tự Trọng, Quận 1, TP.HCM",
+        "expectedLabel": "Đã xác nhận"
+      }
+    },
+    {
+      "id": "TC-FR11-06A",
+      "title": "Hiển thị đúng nhãn tiếng Việt của trạng thái shipping",
+      "buyer": {
+        "name": "Người Mua Trạng Thái 2",
+        "email": "buyer.status2@eshop.com",
+        "password": "BuyerStatus2!"
+      },
+      "order": {
+        "targetStatus": "shipping",
+        "transitions": [
+          "confirmed",
+          "shipping"
+        ],
+        "total_amount": 15000000,
+        "shipping_address": "30 Hai Bà Trưng, Quận 1, TP.HCM",
+        "expectedLabel": "Đang giao"
+      }
+    },
+    {
+      "id": "TC-FR11-06C",
+      "title": "Hiển thị đúng nhãn tiếng Việt của trạng thái delivered",
+      "buyer": {
+        "name": "Người Mua Trạng Thái 2",
+        "email": "buyer.status2@eshop.com",
+        "password": "BuyerStatus2!"
+      },
+      "order": {
+        "targetStatus": "delivered",
+        "transitions": [
+          "confirmed",
+          "shipping",
+          "delivered"
+        ],
+        "total_amount": 25000000,
+        "shipping_address": "40 Hai Bà Trưng, Quận 1, TP.HCM",
+        "expectedLabel": "Đã giao"
+      }
+    },
+    {
+      "id": "TC-FR11-06D",
+      "title": "Hiển thị đúng nhãn tiếng Việt của trạng thái canceled",
+      "buyer": {
+        "name": "Người Mua Trạng Thái 2",
+        "email": "buyer.status2@eshop.com",
+        "password": "BuyerStatus2!"
+      },
+      "order": {
+        "targetStatus": "canceled",
+        "transitions": [
+          "canceled"
+        ],
+        "total_amount": 9000000,
+        "shipping_address": "50 Hai Bà Trưng, Quận 1, TP.HCM",
+        "expectedLabel": "Đã hủy"
+      }
+    }
+  ],
+  "allStatusColorsCase": {
+    "id": "TC-FR11-06B",
+    "title": "Năm trạng thái có cách hiển thị badge phân biệt bằng màu sắc",
+    "buyer": {
+      "name": "Người Mua Màu Sắc",
+      "email": "buyer.colors@eshop.com",
+      "password": "BuyerColors1!"
+    },
+    "expectedDistinctColorCount": 5,
+    "orders": [
+      {
+        "targetStatus": "pending",
+        "transitions": [],
+        "total_amount": 1000000,
+        "shipping_address": "1 Đồng Khởi, Quận 1, TP.HCM",
+        "expectedLabel": "Chờ xác nhận"
+      },
+      {
+        "targetStatus": "confirmed",
+        "transitions": [
+          "confirmed"
+        ],
+        "total_amount": 2000000,
+        "shipping_address": "2 Đồng Khởi, Quận 1, TP.HCM",
+        "expectedLabel": "Đã xác nhận"
+      },
+      {
+        "targetStatus": "shipping",
+        "transitions": [
+          "confirmed",
+          "shipping"
+        ],
+        "total_amount": 3000000,
+        "shipping_address": "3 Đồng Khởi, Quận 1, TP.HCM",
+        "expectedLabel": "Đang giao"
+      },
+      {
+        "targetStatus": "delivered",
+        "transitions": [
+          "confirmed",
+          "shipping",
+          "delivered"
+        ],
+        "total_amount": 4000000,
+        "shipping_address": "4 Đồng Khởi, Quận 1, TP.HCM",
+        "expectedLabel": "Đã giao"
+      },
+      {
+        "targetStatus": "canceled",
+        "transitions": [
+          "canceled"
+        ],
+        "total_amount": 5000000,
+        "shipping_address": "5 Đồng Khởi, Quận 1, TP.HCM",
+        "expectedLabel": "Đã hủy"
+      }
+    ]
+  },
+  "reloadPersistenceCase": {
+    "id": "TC-FR11-03B",
+    "title": "Giữ nguyên phiên đăng nhập và dữ liệu lịch sử đơn hàng sau khi tải lại trang Hồ sơ",
+    "buyer": {
+      "name": "Người Mua Reload",
+      "email": "buyer.reload@eshop.com",
+      "password": "BuyerReload1!"
+    },
+    "orders": [
+      {
+        "targetStatus": "pending",
+        "transitions": [],
+        "total_amount": 18000000,
+        "expectedAmountPattern": "18[.,]000[.,]000\\s?₫",
+        "shipping_address": "99 Nguyễn Huệ, Quận 1, TP.HCM",
+        "expectedLabel": "Chờ xác nhận"
+      },
+      {
+        "targetStatus": "confirmed",
+        "transitions": [
+          "confirmed"
+        ],
+        "total_amount": 22000000,
+        "expectedAmountPattern": "22[.,]000[.,]000\\s?₫",
+        "shipping_address": "100 Nguyễn Huệ, Quận 1, TP.HCM",
+        "expectedLabel": "Đã xác nhận"
+      }
+    ]
+  }
+}
