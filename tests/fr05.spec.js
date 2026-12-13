@@ -1,10 +1,27 @@
-// @ts-check
 const fs = require('fs');
 const path = require('path');
 const { test, expect } = require('@playwright/test');
 
 const dataPath = path.join(__dirname, '..', 'data', 'fr05.json');
 const fr05Data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+
+async function submitSearch(page, query) {
+  const searchInput = page.getByPlaceholder('Tìm kiếm...');
+  const searchButton = page.getByRole('button', { name: 'Tìm', exact: true });
+  await expect(searchInput).toBeVisible();
+  await searchInput.fill(query);
+  await expect(searchInput).toHaveValue(query);
+
+  const [searchResponse] = await Promise.all([
+    page.waitForResponse(
+      (res) =>
+        res.url().includes('/api/products?search=') &&
+        res.request().method() === 'GET'
+    ),
+    searchButton.click(),
+  ]);
+  return searchResponse;
+}
 
 test.describe('FR-05: Xem danh sách & Tìm kiếm sản phẩm (Web Frontend)', () => {
   test.beforeEach(async ({ page }) => {
@@ -40,23 +57,10 @@ test.describe('FR-05: Xem danh sách & Tìm kiếm sản phẩm (Web Frontend)',
 
   for (const tc of fr05Data.searchCases) {
     test(`${tc.id}: ${tc.title}`, async ({ page }) => {
-      const searchInput = page.getByPlaceholder('Tìm kiếm...');
-      const searchButton = page.getByRole('button', { name: 'Tìm', exact: true });
-      const productCards = page.locator('main .grid > div');
+      const productCards = page.getByRole('main').locator('.grid > div');
       const productTitles = productCards.locator('h2');
 
-      await expect(searchInput).toBeVisible();
-      await searchInput.fill(tc.query);
-      await expect(searchInput).toHaveValue(tc.query);
-
-      const [searchResponse] = await Promise.all([
-        page.waitForResponse(
-          (res) =>
-            res.url().includes('/api/products?search=') &&
-            res.request().method() === 'GET'
-        ),
-        searchButton.click(),
-      ]);
+      const searchResponse = await submitSearch(page, tc.query);
 
       expect(searchResponse.status()).toBe(200);
       await expect(productCards).toHaveCount(tc.expectedCount);
@@ -220,7 +224,7 @@ test.describe('FR-05: Xem danh sách & Tìm kiếm sản phẩm (Web Frontend)',
 
   test(`${fr05Data.headingStructureCase.id}: ${fr05Data.headingStructureCase.title}`, async ({ page }) => {
     const tc = fr05Data.headingStructureCase;
-    const h1Headings = page.locator('h1');
+    const h1Headings = page.getByRole('heading', { level: 1 });
 
     await expect(h1Headings.first()).toBeVisible();
     await expect(h1Headings.first()).toHaveText(tc.expectedHeadingText);

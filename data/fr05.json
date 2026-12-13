@@ -158,7 +158,7 @@
     "xssEscape": {
       "id": "TC-FR05-10",
       "title": "Escape an toàn thẻ HTML/XSS trong từ khóa tìm kiếm, không render DOM độc hại",
-      "query": "<h3 id='xss-probe' style='color:red'>XSS</h3>",
+      "query": "<h3 id=\"xss-probe\">XSS</h3>",
       "forbiddenProbeSelector": "#xss-probe"
     }
   }
