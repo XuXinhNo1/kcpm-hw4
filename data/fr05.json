@@ -1,0 +1,133 @@
+{
+  "feature": "FR-05",
+  "defaultCatalog": {
+    "id": "TC-FR05-01",
+    "title": "Hiển thị danh sách tất cả sản phẩm mặc định dạng lưới khi tải trang chủ",
+    "expectedCount": 5,
+    "expectedProducts": [
+      "iPhone 15 Pro Max",
+      "Samsung Galaxy S24 Ultra",
+      "MacBook Pro M3",
+      "Tai nghe AirPods Pro 2",
+      "Bàn phím cơ Keychron Q1"
+    ]
+  },
+  "searchCases": [
+    {
+      "id": "TC-FR05-02A",
+      "category": "full-name",
+      "title": "Tìm kiếm theo tên đầy đủ sản phẩm",
+      "query": "MacBook Pro M3",
+      "expectedCount": 1,
+      "expectedProducts": [
+        "MacBook Pro M3"
+      ]
+    },
+    {
+      "id": "TC-FR05-02",
+      "category": "substring",
+      "title": "Tìm kiếm theo từ khóa con (iPhone)",
+      "query": "iPhone",
+      "expectedCount": 1,
+      "expectedProducts": [
+        "iPhone 15 Pro Max"
+      ]
+    },
+    {
+      "id": "TC-FR05-02B",
+      "category": "substring-multi",
+      "title": "Tìm kiếm theo từ khóa con khớp nhiều sản phẩm (Pro)",
+      "query": "Pro",
+      "expectedCount": 3,
+      "expectedProducts": [
+        "iPhone 15 Pro Max",
+        "MacBook Pro M3",
+        "Tai nghe AirPods Pro 2"
+      ]
+    },
+    {
+      "id": "TC-FR05-03A",
+      "category": "case-insensitive-lower",
+      "title": "Tìm kiếm không phân biệt hoa/thường với chữ thường (samsung)",
+      "query": "samsung",
+      "expectedCount": 1,
+      "expectedProducts": [
+        "Samsung Galaxy S24 Ultra"
+      ]
+    },
+    {
+      "id": "TC-FR05-03B",
+      "category": "case-insensitive-upper",
+      "title": "Tìm kiếm không phân biệt hoa/thường với chữ hoa (IPHONE)",
+      "query": "IPHONE",
+      "expectedCount": 1,
+      "expectedProducts": [
+        "iPhone 15 Pro Max"
+      ]
+    },
+    {
+      "id": "TC-FR05-04",
+      "category": "vietnamese-diacritics",
+      "title": "Tìm kiếm bằng tiếng Việt có dấu (Bàn phím)",
+      "query": "Bàn phím",
+      "expectedCount": 1,
+      "expectedProducts": [
+        "Bàn phím cơ Keychron Q1"
+      ]
+    }
+  ],
+  "clearSearchCase": {
+    "id": "TC-FR05-06",
+    "title": "Xóa từ khóa tìm kiếm và khôi phục toàn bộ danh sách sản phẩm mặc định",
+    "initialQuery": "iPhone",
+    "initialExpectedProducts": [
+      "iPhone 15 Pro Max"
+    ],
+    "clearedQuery": "",
+    "expectedCount": 5,
+    "expectedProducts": [
+      "iPhone 15 Pro Max",
+      "Samsung Galaxy S24 Ultra",
+      "MacBook Pro M3",
+      "Tai nghe AirPods Pro 2",
+      "Bàn phím cơ Keychron Q1"
+    ]
+  },
+  "emptyStateCase": {
+    "id": "TC-FR05-07",
+    "title": "Tìm kiếm từ khóa không có kết quả hiển thị thông báo Empty State phù hợp",
+    "query": "NonExistentXYZ123",
+    "expectedCount": 0,
+    "expectedEmptyPattern": "không tìm thấy|không có sản phẩm|chưa có sản phẩm|trống"
+  },
+  "loadingStateCase": {
+    "id": "TC-FR05-14",
+    "title": "Hiển thị trạng thái loading khi đang chờ phản hồi tải dữ liệu tìm kiếm",
+    "query": "iPhone",
+    "expectedLoadingPattern": "đang tải|loading",
+    "expectedCount": 1,
+    "expectedProducts": [
+      "iPhone 15 Pro Max"
+    ]
+  },
+  "priceFormatCase": {
+    "id": "TC-FR05-11",
+    "title": "Định dạng giá sản phẩm đúng phân cách hàng nghìn và đơn vị ₫",
+    "expectedCount": 5,
+    "expectedPricePattern": "^\\d{1,3}([.,]\\d{3})+\\s?₫$",
+    "forbiddenCurrencyText": "VND"
+  },
+  "imageAltCase": {
+    "id": "TC-FR05-12",
+    "title": "Ảnh sản phẩm hiển thị đầy đủ và có thuộc tính alt mô tả không rỗng",
+    "expectedCount": 5,
+    "expectedAltPattern": "\\S+",
+    "expectedSrcPattern": "^https?://.+"
+  },
+  "headingStructureCase": {
+    "id": "TC-FR05-13",
+    "title": "Trang chủ chỉ có đúng 1 thẻ h1 duy nhất với tiêu đề mô tả nội dung trang",
+    "expectedH1Count": 1,
+    "expectedHeadingText": "Danh sách sản phẩm"
+  }
+}
